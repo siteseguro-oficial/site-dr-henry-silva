@@ -140,7 +140,7 @@ legend{font-size:14.5px;color:var(--soft);margin-bottom:8px;padding:0}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"text pic" "text cta";column-gap:clamp(28px,5vw,72px);row-gap:22px;align-items:center}
 .hero-text{grid-area:text}.pic{grid-area:pic}.hero-cta{grid-area:cta;align-self:start;display:grid;gap:12px}
 .btn.big{width:100%;min-height:60px;font-size:17px}
-.hero-cta .sub{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;font-size:14.5px;color:var(--soft)}
+.hero-cta .sub{text-align:center;font-size:14.5px;color:var(--soft)}
 .walink{display:inline-flex;align-items:center;gap:8px;color:var(--ink);text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--gold);min-height:44px}
 .hero-text{display:grid;gap:24px;justify-items:start}
 .lead{font-size:19.5px;color:var(--soft);max-width:31em}
@@ -320,7 +320,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
     </div>
     <div class="hero-cta">
       <a class="btn gold big" href="#agendar">Quero agendar minha avaliação</a>
-      <div class="sub"><a class="walink wa-link" href="#"><svg class="wa"><use href="#wa"/></svg>Prefiro falar no WhatsApp</a><span>Mauá e Tatuapé</span></div>
+      <p class="sub">Atendimento em Mauá e no Tatuapé · resposta pelo WhatsApp</p>
     </div>
   </div>
 </header>
@@ -555,14 +555,14 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
     <svg class="mono" aria-hidden="true"><use href="#mono"/></svg>
     <h2>Seu novo sorriso começa com uma <em>avaliação.</em></h2>
     <p>Na avaliação, o Dr. Henry examina seus dentes, mostra o que é possível no seu caso e apresenta o plano e o valor. Você decide com calma depois de ver tudo.</p>
-    <div class="fc-row"><a class="btn gold big" href="#agendar">Agendar minha avaliação</a><a class="btn ghost wa-link" href="#"><svg class="wa"><use href="#wa"/></svg>Chamar no WhatsApp</a></div>
+    <div class="fc-row"><a class="btn gold big" href="#agendar">Agendar minha avaliação</a></div>
     <p class="fc-micro">Unidades em Mauá e no Tatuapé · WhatsApp (11) 96942-9211</p>
   </div>
 </section>
 
 <footer><div class="wrap"><span>© <span id="yr">2026</span> Dr. Henry Silva. Todos os direitos reservados.</span><span>Cirurgião-dentista responsável: Dr. Henry Silva · CROSP 154622</span><a href="https://www.instagram.com/dr.henrysilva/">@dr.henrysilva</a></div></footer>
 
-<div class="sticky" id="sticky"><a class="btn gold" href="#agendar">Agendar avaliação</a><a class="btn ghost wa-link" href="#" aria-label="WhatsApp"><svg class="wa"><use href="#wa"/></svg></a></div>
+<div class="sticky" id="sticky"><a class="btn gold" href="#agendar">Agendar avaliação</a></div>
 
 <script>
 {
