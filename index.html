@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dr. Henry Silva</title>
+<meta name="description" content="Lentes de resina estratificadas em Mauá e no Tatuapé. Agende sua avaliação com a equipe do Dr. Henry Silva, CROSP 154622.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Josefin+Sans:wght@300;400&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a premium aesthetic dentist; a landing page built to turn ad clicks into booked evaluations
+   IDEA his own feed brand: black marble, the HS monogram, thin capitals and gold serif lines, told as a story from fear to new smile
+   PICTURE a finished veneer smile in the first screen with his real profile photo, then a before/after slider of a polished case
+   COLOUR black marble ground, ivory text, champagne gold for every call to action, one ivory band for reading
+   TYPE Cormorant Garamond headlines, Josefin Sans brand capitals, Jost text
+   LAYOUT laptop: promise and button left, smile right; phone: promise, smile, button, with a sticky booking bar */
+:root{color-scheme:dark;--bg:#0b0a09;--bg2:#13110f;--ink:#f3eee6;--soft:#bdb5a9;--gold:#c9a76b;--gold2:#e2c891;--line:#2a2621;--ivory:#f4efe7;--ivink:#191512;--ivsoft:#5d544a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Jost,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.05;letter-spacing:-.01em;text-wrap:balance;margin:0}
+h1{font-size:clamp(42px,5.4vw,70px)}
+h2{font-size:clamp(34px,4.2vw,54px)}
+h3{font-size:25px;line-height:1.15}
+em{font-style:italic;font-weight:500;color:var(--gold2)}
+p{margin:0}
+.band{position:relative;padding-block:clamp(60px,8vw,112px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1200px;margin:0 auto;position:relative}
+.caps{font-family:"Josefin Sans",sans-serif;font-weight:300;letter-spacing:.14em;text-transform:uppercase}
+.kicker{display:flex;align-items:center;gap:14px;color:var(--gold2);font-size:13px}
+.kicker::before{content:"";width:56px;height:1px;background:var(--gold)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:14px 28px;border-radius:999px;font:600 16px Jost,sans-serif;text-decoration:none;white-space:nowrap;transition:transform .2s,box-shadow .2s;cursor:pointer;border:0}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(201,167,107,.25)}
+.btn:focus-visible,a:focus-visible,summary:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
+.gold{background:linear-gradient(135deg,#ead4a2,#b8914f);color:#16110a}
+.ghost{border:1px solid #5a4f40;color:var(--ink);background:transparent}
+.wa{width:20px;height:20px;flex:none}
+.micro{font-size:14px;color:var(--soft);display:flex;gap:8px 18px;flex-wrap:wrap}
+.micro span{display:inline-flex;align-items:center;gap:7px;white-space:nowrap}
+.micro span::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gold)}
+.marble{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.ctarow{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+/* nav */
+.nav{position:sticky;top:0;z-index:40;background:rgba(11,10,9,.88);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:10px max(5vw,16px)}
+.nav .wrap{display:flex;align-items:center;gap:20px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto}
+.logo svg{width:24px;height:36px;flex:none;color:var(--gold2)}
+.logo b{display:block;font:400 16.5px "Josefin Sans",sans-serif;letter-spacing:.16em;line-height:1.1}
+.logo small{display:block;font:300 10.5px "Josefin Sans",sans-serif;letter-spacing:.16em;color:var(--soft);text-transform:uppercase;margin-top:3px}
+.links{display:flex}
+.links a{text-decoration:none;padding:10px 12px;font-size:14.5px;color:var(--soft)}
+.links a:hover{color:var(--ink)}
+.nav .btn{min-height:44px;padding:8px 20px;font-size:15px}
+/* hero */
+.hero{padding-top:clamp(40px,5vw,76px);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.hero-text{display:grid;gap:24px;justify-items:start}
+.lead{font-size:19.5px;color:var(--soft);max-width:31em}
+.pic{position:relative}
+.pic .main{border-radius:26px;overflow:hidden;border:1px solid rgba(201,167,107,.5);box-shadow:0 40px 80px rgba(0,0,0,.6);aspect-ratio:5/4}
+.pic .main img{width:100%;height:100%;object-fit:cover;object-position:50% 35%}
+.doc{position:absolute;left:-18px;bottom:-26px;display:flex;align-items:center;gap:14px;background:rgba(17,15,13,.94);border:1px solid var(--line);border-radius:18px;padding:12px 18px 12px 12px;box-shadow:0 20px 40px rgba(0,0,0,.5)}
+.doc img{width:58px;height:58px;border-radius:50%;object-fit:cover;object-position:50% 20%;border:2px solid var(--gold)}
+.doc b{display:block;font-weight:500;font-size:16px}
+.doc small{display:block;color:var(--soft);font-size:13.5px;line-height:1.3}
+.seal{position:absolute;right:-10px;top:-18px;background:var(--bg);border:1px solid var(--gold);border-radius:999px;padding:8px 16px;font-size:13.5px;color:var(--gold2)}
+/* pain */
+.pain{background:var(--bg2);border-block:1px solid var(--line)}
+.pain .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+.pain ul{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:14px}
+.pain li{display:flex;gap:14px;align-items:flex-start;font-size:18px}
+.pain li::before{content:"";flex:none;width:22px;height:22px;margin-top:4px;border-radius:50%;border:1px solid var(--gold);background:radial-gradient(circle,var(--gold) 0 3px,transparent 4px)}
+.turn{border-left:1px solid var(--gold);padding-left:28px;display:grid;gap:18px}
+.turn p{color:var(--soft);font-size:18.5px}
+.turn p b{color:var(--ink);font-weight:500}
+/* before after */
+.ba .wrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(28px,5vw,72px);align-items:center}
+.ba .txt{display:grid;gap:20px;justify-items:start}
+.ba .txt p{color:var(--soft);font-size:18px}
+.cmp{position:relative;aspect-ratio:840/431;border-radius:22px;overflow:hidden;border:1px solid rgba(201,167,107,.5);user-select:none;box-shadow:0 30px 60px rgba(0,0,0,.5)}
+.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cmp .top{clip-path:inset(0 calc(100% - var(--x,50%)) 0 0)}
+.bar{position:absolute;top:0;bottom:0;left:var(--x,50%);width:2px;background:var(--gold2);transform:translateX(-1px);pointer-events:none}
+.bar::after{content:"";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:46px;height:46px;border-radius:50%;background:var(--gold2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 6 3 12l6 6M15 6l6 6-6 6' fill='none' stroke='%2316110a' stroke-width='2'/%3E%3C/svg%3E") center/22px no-repeat}
+.cmp .lab{position:absolute;bottom:12px;padding:5px 12px;border-radius:999px;background:rgba(0,0,0,.65);font-size:13.5px;pointer-events:none}
+.cmp .lb{left:12px}.cmp .la{right:12px}
+.cmp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.hint{font-size:14px;color:var(--soft);margin-top:12px;text-align:center}
+/* gallery */
+.gal{background:var(--bg2);border-block:1px solid var(--line)}
+.head{display:grid;gap:16px;max-width:44em;margin-bottom:40px}
+.head p{color:var(--soft);font-size:18px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.tile{position:relative;aspect-ratio:4/5;overflow:hidden;border-radius:16px;background:#000;border:1px solid var(--line);padding:0;cursor:pointer;color:var(--ink);font:inherit;text-align:left}
+.tile img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.tile:hover img{transform:scale(1.05)}
+.tile span{position:absolute;left:0;right:0;bottom:0;padding:40px 14px 12px;background:linear-gradient(transparent,rgba(0,0,0,.85));font-size:14.5px;line-height:1.3}
+.galcta{margin-top:36px;display:flex;justify-content:center}
+dialog{border:1px solid var(--line);border-radius:20px;padding:0;background:var(--bg2);color:var(--ink);max-width:min(940px,94vw);width:100%}
+dialog::backdrop{background:rgba(0,0,0,.82)}
+.dlg{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr)}
+.dlg img{width:100%;height:100%;max-height:82vh;object-fit:contain;background:#000}
+.dlg div{padding:30px;display:grid;gap:16px;align-content:center}
+.dlg p{color:var(--soft)}
+.x{position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:50%;background:rgba(0,0,0,.65);color:#fff;border:1px solid var(--line);font-size:22px;cursor:pointer;z-index:2}
+/* ivory: why natural */
+.ivory{background:var(--ivory);color:var(--ivink)}
+.ivory em{color:#94702f}
+.ivory .soft{color:var(--ivsoft)}
+.layers{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.layers .duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+.layers .duo img{border-radius:18px;aspect-ratio:4/5;object-fit:cover;width:100%}
+.notes{display:grid;gap:22px;margin-top:28px}
+.notes div{border-top:1px solid #d8cdbd;padding-top:16px}
+.notes h3{font-size:24px;margin-bottom:4px}
+.notes p{color:var(--ivsoft)}
+/* about */
+.about .wrap{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(28px,6vw,90px);align-items:center}
+.portrait{position:relative;width:clamp(180px,22vw,250px);aspect-ratio:1}
+.portrait img{width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:50% 25%;border:1px solid var(--gold);padding:8px;background:var(--bg)}
+.portrait::before{content:"";position:absolute;inset:-18px;border-radius:50%;border:1px solid rgba(201,167,107,.35)}
+.about .txt{display:grid;gap:18px;max-width:40em}
+.about .txt p{color:var(--soft);font-size:18px}
+.sign{display:flex;align-items:center;gap:14px;margin-top:6px}
+.sign svg{width:26px;height:38px;color:var(--gold2)}
+.sign span{font:300 14px "Josefin Sans",sans-serif;letter-spacing:.16em;text-transform:uppercase}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.step{border:1px solid var(--line);border-radius:20px;padding:28px;display:grid;gap:12px;align-content:start;background:linear-gradient(180deg,#16140f,#0e0d0b)}
+.step .n{font:500 italic 48px "Cormorant Garamond",serif;color:var(--gold);line-height:1}
+.step p{color:var(--soft)}
+.stepcta{margin-top:36px;display:flex;justify-content:center}
+/* rework */
+.rw{border-radius:26px;overflow:hidden;border:1px solid var(--line);display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);background:var(--bg2)}
+.rw img{width:100%;height:100%;object-fit:cover}
+.rw .in{padding:clamp(26px,4vw,52px);display:grid;gap:16px;align-content:center;justify-items:start}
+.rw p,.rw li{color:var(--soft)}
+.rw ul{margin:0;padding-left:20px;display:grid;gap:6px}
+.also{margin-top:18px;border:1px solid var(--line);border-radius:20px;padding:22px 26px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.also p{color:var(--soft)}
+.also b{color:var(--ink);font-weight:500}
+/* faq */
+.faq{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px)}
+details{border-bottom:1px solid #d8cdbd}
+summary{cursor:pointer;list-style:none;padding:20px 40px 20px 0;font:600 22px "Cormorant Garamond",serif;position:relative;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:6px;top:16px;font:300 28px Jost,sans-serif;color:#94702f}
+details[open] summary::after{content:"−"}
+details p{padding:0 0 20px;color:var(--ivsoft)}
+/* form */
+.book{overflow:hidden}
+.book .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.book .txt{display:grid;gap:20px}
+.book .txt p{color:var(--soft);font-size:18px}
+.units{display:grid;gap:12px;margin-top:6px}
+.unit{display:flex;gap:14px;align-items:flex-start;border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.unit b{font-weight:500}
+.unit p{font-size:15px!important}
+.unit a{color:var(--gold2);text-decoration:none;font-size:15px}
+form{background:var(--bg2);border:1px solid rgba(201,167,107,.45);border-radius:24px;padding:clamp(22px,3vw,36px);display:grid;gap:16px;box-shadow:0 30px 60px rgba(0,0,0,.5)}
+form h3{font-size:30px}
+label{display:grid;gap:6px;font-size:14.5px;color:var(--soft)}
+input,select{font:16px Jost,sans-serif;color:var(--ink);background:#0d0c0a;border:1px solid #3a342c;border-radius:12px;padding:13px 14px;min-height:50px;width:100%}
+select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='m6 9 6 6 6-6' fill='none' stroke='%23c9a76b' stroke-width='2'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;background-size:18px;padding-right:40px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+.err{color:#f0a08a;font-size:14px;min-height:0}
+form .btn{width:100%}
+.done{display:none;gap:14px;text-align:center;justify-items:center}
+.done.on{display:grid}
+.done p{color:var(--soft)}
+.fine{font-size:13px;color:#8f877b;text-align:center}
+/* instagram end */
+.ig{background:var(--bg2);border-top:1px solid var(--line)}
+.profile{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:clamp(18px,4vw,44px);align-items:center;margin-bottom:28px}
+.ring{width:clamp(92px,11vw,132px);aspect-ratio:1;border-radius:50%;padding:3px;background:conic-gradient(from 200deg,#f9ce34,#ee2a7b,#6228d7,#f9ce34)}
+.ring img{width:100%;height:100%;border-radius:50%;border:4px solid var(--bg2);object-fit:cover;object-position:50% 20%}
+.handle{display:flex;align-items:center;gap:8px;font-size:21px;font-weight:500}
+.stats{display:flex;gap:8px 24px;margin:6px 0 8px;color:var(--soft);font-size:15.5px;flex-wrap:wrap}
+.stats span{white-space:nowrap}
+.stats b{color:var(--ink)}
+.bio{font-size:15.5px;color:var(--soft);line-height:1.5}
+.bio b{color:var(--ink);font-weight:500}
+.iggrid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px}
+.iggrid a{aspect-ratio:3/4;overflow:hidden;display:block}
+.iggrid img{width:100%;height:100%;object-fit:cover;transition:opacity .2s}
+.iggrid a:hover img{opacity:.8}
+footer{border-top:1px solid var(--line);padding:30px max(5vw,16px);color:var(--soft);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-between}
+.sticky{display:none}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media(max-width:960px){.links{display:none}.hero .wrap,.pain .wrap,.ba .wrap,.layers,.faq,.book .wrap{grid-template-columns:minmax(0,1fr)}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:minmax(0,1fr)}.rw{grid-template-columns:minmax(0,1fr)}.rw img{aspect-ratio:16/10;height:auto}.dlg{grid-template-columns:minmax(0,1fr)}.dlg img{max-height:55vh}.iggrid{grid-template-columns:repeat(3,minmax(0,1fr))}.pic{margin:0 10px 30px}}
+@media(max-width:640px){body{font-size:16.5px}.nav .btn{display:none}.about .wrap{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center}.about .txt{justify-items:center}.profile{grid-template-columns:auto minmax(0,1fr)}.profile .btn{grid-column:1/-1}.two{grid-template-columns:minmax(0,1fr)}.ctarow .btn{flex:1 1 100%}.doc{left:-6px;bottom:-30px;padding:10px 14px 10px 10px}.doc img{width:46px;height:46px}.seal{right:-4px;top:-16px;font-size:12.5px}.turn{padding-left:20px}.sticky{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));background:rgba(11,10,9,.95);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .25s}.sticky.on{transform:none}.sticky .btn{min-height:50px}.sticky .gold{flex:1}.sticky .ghost{width:54px;padding:0}footer{padding-bottom:100px}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.6-.3Z"/></symbol>
+<symbol id="mono" viewBox="0 0 40 58"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"><path d="M3 2v54M37 2v54M3 29h6M31 29h6"/><path d="M30 9c-2-4-7-5-11-4-5 1-8 5-7 10 1 4 5 6 9 8s9 4 9 10c0 5-4 9-10 9-4 0-8-2-10-6"/></g></symbol>
+<symbol id="veins" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice"><g fill="none" stroke="#fff" stroke-linecap="round"><path d="M-40 120 C160 160 260 60 420 140 S700 300 860 220 1120 120 1260 200" stroke-opacity=".07" stroke-width="1.2"/><path d="M-30 520 C120 470 240 560 380 520 S640 380 760 460 980 640 1240 560" stroke-opacity=".06" stroke-width="1"/><path d="M300 -20 C320 120 260 220 340 340 S520 520 480 820" stroke-opacity=".05" stroke-width="1.4"/><path d="M820 -20 C860 140 780 260 900 380 S1100 560 1060 820" stroke-opacity=".045" stroke-width="1"/><path d="M420 140 C470 200 520 210 600 190" stroke-opacity=".06" stroke-width=".8"/><path d="M760 460 C800 520 860 540 940 520" stroke-opacity=".06" stroke-width=".8"/></g></symbol>
+</defs></svg>
+
+<nav class="nav" aria-label="Principal"><div class="wrap">
+  <a class="logo" href="#inicio"><svg aria-hidden="true"><use href="#mono"/></svg><span><b>DR. HENRY SILVA</b><small>Odontologia estética e funcional</small></span></a>
+  <div class="links"><a href="#resultados">Resultados</a><a href="#por-que">Por que fica natural</a><a href="#dr-henry">Dr. Henry</a><a href="#duvidas">Dúvidas</a></div>
+  <a class="btn gold" href="#agendar">Agendar avaliação</a>
+</div></nav>
+
+<header class="band hero" id="inicio">
+  <svg class="marble" aria-hidden="true"><use href="#veins"/></svg>
+  <div class="wrap">
+    <div class="hero-text">
+      <div class="kicker caps">Lentes de resina · Mauá e Tatuapé</div>
+      <h1>Lentes tão naturais que ninguém percebe que são <em>lentes.</em></h1>
+      <p class="lead">Espaços, manchas ou dentes de tamanhos diferentes? O Dr. Henry desenha um sorriso que combina com o seu rosto, feito em camadas de resina como um dente de verdade. Sem cara de dentadura, sem branco artificial.</p>
+      <div class="ctarow">
+        <a class="btn gold" href="#agendar">Quero agendar minha avaliação</a>
+        <a class="btn ghost wa-link" href="#"><svg class="wa"><use href="#wa"/></svg>Falar no WhatsApp</a>
+      </div>
+      <div class="micro"><span>Atendimento em Mauá e no Tatuapé</span><span>Agendamento pelo WhatsApp</span></div>
+    </div>
+    <div class="pic">
+      <div class="main"><img src="hero.webp" alt="Sorriso finalizado com lentes de resina feitas pelo Dr. Henry Silva"></div>
+      <div class="seal">Resultado real de paciente</div>
+      <div class="doc"><img src="avatar.webp" alt="Dr. Henry Silva"><div><b>Dr. Henry Silva</b><small>CROSP 154622<br>Lentes de resina estratificadas</small></div></div>
+    </div>
+  </div>
+</header>
+
+<section class="band pain"><div class="wrap">
+  <div>
+    <h2>Você também <em>esconde</em> o sorriso?</h2>
+    <ul>
+      <li>Sorri de boca fechada nas fotos</li>
+      <li>Coloca a mão na frente da boca quando dá risada</li>
+      <li>Repara nos espaços, nas manchas ou no tamanho dos dentes toda vez que se olha no espelho</li>
+      <li>Já pensou em lentes, mas tem medo de ficar com dente falso</li>
+    </ul>
+  </div>
+  <div class="turn">
+    <h3>Esse medo tem motivo.</h3>
+    <p>Lente mal planejada fica grossa, branca demais e sem vida. Todo mundo percebe na hora.</p>
+    <p><b>Por isso o Dr. Henry trabalha com lentes de resina estratificadas:</b> camadas de cor, brilho e translucidez aplicadas uma a uma, para que o resultado pareça o seu dente, só que do jeito que você sempre quis.</p>
+    <div class="ctarow" style="margin-top:6px"><a class="btn gold" href="#agendar">Quero avaliar meu sorriso</a></div>
+  </div>
+</div></section>
+
+<section class="band ba" id="antes-depois">
+  <svg class="marble" aria-hidden="true"><use href="#veins"/></svg>
+  <div class="wrap">
+    <div class="txt">
+      <div class="kicker caps">Antes e depois</div>
+      <h2>De dentes manchados e desiguais a um sorriso que <em>brilha.</em></h2>
+      <p>Mesma paciente, mesmo ângulo. Cor uniforme, formato harmônico e o brilho de um dente natural, sem aquele branco de geladeira.</p>
+      <a class="btn gold" href="#agendar">Quero um resultado assim</a>
+    </div>
+    <div>
+      <div class="cmp" id="cmp"><img src="after.webp" alt="Depois: sorriso com lentes de resina finalizadas"><img class="top" src="before.webp" alt="Antes: dentes manchados e desiguais"><div class="bar"></div><span class="lab lb">Antes</span><span class="lab la">Depois</span><input type="range" min="0" max="100" value="50" id="cmpr" aria-label="Arraste para comparar antes e depois"></div>
+      <p class="hint">Arraste para comparar</p>
+    </div>
+  </div>
+</section>
+
+<section class="band gal" id="resultados"><div class="wrap">
+  <div class="head"><div class="kicker caps">Resultados reais</div><h2>Cada sorriso planejado para o rosto de <em>quem sorri.</em></h2><p>Todos os casos abaixo são pacientes do Dr. Henry, publicados no perfil dele. Toque para ver de perto.</p></div>
+  <div class="grid" id="grid"></div>
+  <div class="galcta"><a class="btn gold" href="#agendar">Quero transformar meu sorriso</a></div>
+</div></section>
+
+<dialog id="dlg"><button class="x" id="dlgx" aria-label="Fechar">×</button><div class="dlg"><img id="dimg" alt=""><div><h3 id="dtitle"></h3><p id="dtext"></p><a class="btn gold" href="#agendar" id="dcta">Quero um resultado assim</a></div></div></dialog>
+
+<section class="band ivory" id="por-que"><div class="wrap layers">
+  <div class="duo"><img src="g11b.webp" alt="Lentes de resina vistas de perfil, com textura natural"><img src="g12c.webp" alt="Sorriso com lentes de resina de frente"></div>
+  <div>
+    <div class="kicker caps" style="color:#94702f">Por que fica natural</div>
+    <h2 style="margin-top:16px">O segredo está nas <em>camadas.</em></h2>
+    <p class="soft" style="margin-top:16px;font-size:18px">Um dente de verdade não tem uma cor só: é mais opaco perto da gengiva e translúcido na ponta. Uma lente feita de um bloco só não reproduz isso. A lente estratificada, sim.</p>
+    <div class="notes">
+      <div><h3>Cor escolhida para o seu rosto</h3><p>Tom de pele, olhos e formato do rosto definem a cor, não a cartela mais clara.</p></div>
+      <div><h3>Textura e brilho de dente natural</h3><p>A superfície é esculpida e polida para refletir a luz como um dente de verdade.</p></div>
+      <div><h3>Feita no consultório e reparável</h3><p>A resina é aplicada direto no dente e, se precisar, pode ser reparada e polida nas revisões.</p></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="band about" id="dr-henry">
+  <svg class="marble" aria-hidden="true"><use href="#veins"/></svg>
+  <div class="wrap">
+    <div class="portrait"><img src="avatar.webp" alt="Dr. Henry Silva"></div>
+    <div class="txt">
+      <div class="kicker caps">Quem vai cuidar do seu sorriso</div>
+      <h2>Dr. Henry <em>Silva</em></h2>
+      <p>Cirurgião-dentista, CROSP 154622, com atendimento em Mauá e no Tatuapé. A rotina dele é dedicada às lentes de resina estratificadas, ao retrabalho de lentes que não ficaram boas e à reabilitação com implantes.</p>
+      <p>No consultório, o clima é leve: você entende cada etapa, vê a simulação antes de aplicar e participa da escolha de cor e formato. Até a playlist quem escolhe é o paciente.</p>
+      <div class="sign"><svg aria-hidden="true"><use href="#mono"/></svg><span>Odontologia estética e funcional</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <div class="head"><div class="kicker caps">Como funciona</div><h2>Três passos até o seu <em>novo sorriso.</em></h2></div>
+  <div class="steps">
+    <div class="step"><span class="n">i.</span><h3>Avaliação e planejamento</h3><p>Exame, fotos e conversa sobre o que você quer mudar. Você sai sabendo o plano, quantos dentes e o valor do tratamento.</p></div>
+    <div class="step"><span class="n">ii.</span><h3>Prova do sorriso</h3><p>Antes de qualquer aplicação, você vê uma simulação do formato na sua boca e opina sobre tamanho e contorno.</p></div>
+    <div class="step"><span class="n">iii.</span><h3>Aplicação e acabamento</h3><p>As camadas de resina são aplicadas, esculpidas e polidas. Depois, revisões para manter forma e brilho.</p></div>
+  </div>
+  <div class="stepcta"><a class="btn gold" href="#agendar">Começar pela avaliação</a></div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <div class="rw"><img src="p08.webp" alt="Lentes de resina refeitas com textura natural"><div class="in"><div class="kicker caps">Retrabalho de lentes</div><h2>Já fez lentes e <em>não gostou?</em></h2><p>Lentes brancas demais, grossas ou sem textura podem ser refeitas. O retrabalho estético corrige cor, forma e espessura para devolver naturalidade.</p><ul><li>Cor que combina com você</li><li>Espessura e formato proporcionais</li><li>Textura e borda de dente natural</li></ul><a class="btn gold" href="#agendar" data-need="Refazer lentes antigas">Quero avaliar minhas lentes</a></div></div>
+  <div class="also"><p><b>Perdeu dentes?</b> O Dr. Henry também faz implantes e protocolo, com carga imediata quando o caso permite.</p><a class="btn ghost" href="#agendar" data-need="Implantes ou protocolo">Falar sobre implantes</a></div>
+</div></section>
+
+<section class="band ivory" id="duvidas"><div class="wrap faq">
+  <div class="head"><h2>Antes de agendar, você pode estar se <em>perguntando...</em></h2><p class="soft">Ficou outra dúvida? Pergunte no WhatsApp.</p></div>
+  <div>
+    <details open><summary>Lente de resina desgasta o dente?</summary><p>Na maioria dos casos de resina o desgaste é mínimo ou nenhum. Isso depende da posição e do formato dos seus dentes e é definido na avaliação.</p></details>
+    <details><summary>Vai ficar com cara de dente falso?</summary><p>É exatamente isso que a técnica estratificada evita: camadas com cores e translucidez diferentes e uma cor escolhida para o seu rosto. E você vê a simulação antes da aplicação.</p></details>
+    <details><summary>Resina ou porcelana?</summary><p>A resina é aplicada no consultório, costuma exigir menos sessões e pode ser reparada. A porcelana é feita em laboratório e resiste mais a manchas. O Dr. Henry indica a melhor opção para o seu caso.</p></details>
+    <details><summary>Quanto tempo dura?</summary><p>Depende dos seus hábitos e da manutenção. Polimento e revisões periódicas mantêm o brilho e a forma por anos.</p></details>
+    <details><summary>Quanto custa?</summary><p>O valor depende do número de dentes e do planejamento. Ele é apresentado na avaliação, junto com o plano de tratamento.</p></details>
+    <details><summary>Fiz lentes em outro lugar e não gostei. Dá para refazer?</summary><p>Sim. O retrabalho estético avalia o que pode ser ajustado ou refeito para devolver naturalidade ao sorriso.</p></details>
+  </div>
+</div></section>
+
+<section class="band book" id="agendar">
+  <svg class="marble" aria-hidden="true"><use href="#veins"/></svg>
+  <div class="wrap">
+    <div class="txt">
+      <div class="kicker caps">Agende sua avaliação</div>
+      <h2>O sorriso que você esconde pode ser o que você vai querer <em>mostrar.</em></h2>
+      <p>Preencha em 30 segundos. A equipe do Dr. Henry continua a conversa pelo WhatsApp para encontrar o melhor horário para você.</p>
+      <div class="units">
+        <div class="unit"><div><b>Mauá</b><p>Vila Bocaina, Mauá, SP, CEP 09310-030</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Clinica+Odontol%C3%B3gica+Dr.+Henry+Silva+Mau%C3%A1">Ver no mapa →</a></div></div>
+        <div class="unit"><div><b>Tatuapé</b><p>Zona Leste, São Paulo. Endereço enviado no agendamento.</p></div></div>
+      </div>
+    </div>
+    <form id="lead" novalidate>
+      <h3>Quero agendar minha avaliação</h3>
+      <label>Seu nome<input id="f-nome" name="nome" autocomplete="name" placeholder="Como podemos te chamar?"></label>
+      <label>WhatsApp<input id="f-tel" name="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="(11) 90000-0000"></label>
+      <div class="two">
+        <label>O que você quer melhorar?<select id="f-need"><option>Espaços entre os dentes</option><option>Cor ou manchas</option><option>Formato ou tamanho dos dentes</option><option>Refazer lentes antigas</option><option>Implantes ou protocolo</option><option>Ainda não sei, quero avaliar</option></select></label>
+        <label>Unidade<select id="f-unid"><option>Mauá</option><option>Tatuapé</option></select></label>
+      </div>
+      <p class="err" id="f-err" role="alert"></p>
+      <button class="btn gold" type="submit"><svg class="wa"><use href="#wa"/></svg>Agendar pelo WhatsApp</button>
+      <p class="fine">Seus dados são usados só para o agendamento.</p>
+      <div class="done" id="done"><h3>Tudo pronto!</h3><p>Toque no botão para enviar sua mensagem e escolher o horário.</p><a class="btn gold" id="done-link" href="#"><svg class="wa"><use href="#wa"/></svg>Abrir o WhatsApp</a></div>
+    </form>
+  </div>
+</section>
+
+<section class="band ig" id="instagram"><div class="wrap">
+  <div class="profile">
+    <div class="ring"><img src="avatar.webp" alt="Foto de perfil do Dr. Henry Silva"></div>
+    <div>
+      <div class="handle">dr.henrysilva <svg width="18" height="18" viewBox="0 0 24 24" aria-label="Verificado"><path fill="#3897f0" d="m12 1 2.6 2.2 3.4-.4.9 3.3 3 1.6-1.3 3.2 1.3 3.2-3 1.6-.9 3.3-3.4-.4L12 23l-2.6-2.2-3.4.4-.9-3.3-3-1.6L3.4 13 2.1 9.8l3-1.6.9-3.3 3.4.4z"/><path d="m7.5 12 3 3 6-6" stroke="#fff" stroke-width="2.2" fill="none"/></svg></div>
+      <div class="stats"><span><b>178</b> publicações</span><span><b>4.499</b> seguidores</span></div>
+      <p class="bio"><b>Dr. Henry Silva | CROSP 154622</b><br>Lentes de resina, implantes e protocolo · Mauá e Tatuapé</p>
+    </div>
+    <a class="btn ghost" href="https://www.instagram.com/dr.henrysilva/">Seguir no Instagram</a>
+  </div>
+  <div class="iggrid" id="iggrid"></div>
+</div></section>
+
+<footer><div class="wrap"><span>© <span id="yr">2026</span> Dr. Henry Silva. Todos os direitos reservados.</span><span>Cirurgião-dentista responsável: Dr. Henry Silva · CROSP 154622</span><a href="https://www.instagram.com/dr.henrysilva/">@dr.henrysilva</a></div></footer>
+
+<div class="sticky" id="sticky"><a class="btn gold" href="#agendar">Agendar avaliação</a><a class="btn ghost wa-link" href="#" aria-label="WhatsApp"><svg class="wa"><use href="#wa"/></svg></a></div>
+
+<script>
+{
+  const num = '5511969429211';
+  const base = 'Olá! Vim pelo site do Dr. Henry e quero agendar uma avaliação de lentes de resina.';
+  const wa = t => 'https://wa.me/' + num + '?text=' + encodeURIComponent(t);
+  const track = (ev, data) => { try { if (window.fbq) fbq('track', ev, data); if (window.gtag) gtag('event', ev === 'Lead' ? 'generate_lead' : 'contact', data); } catch (e) {} };
+  for (const a of document.querySelectorAll('.wa-link')) { a.href = wa(base); a.addEventListener('click', () => track('Contact')); }
+  const posts = [
+    {img:'g05.webp', t:'Espaços fechados, sorriso harmônico', x:'Os espaços entre os dentes e as diferenças de formato deram lugar a um sorriso harmônico, iluminado e cheio de personalidade.'},
+    {img:'g03.webp', t:'Forma, proporção e cor', x:'Forma, proporção, cor e anatomia trabalhadas para transformar o sorriso sem perder a naturalidade.'},
+    {img:'g12.webp', t:'O sorriso que chama atenção pelos motivos certos', x:'Com lentes em resina, harmonia e proporção para quem escondia o sorriso nas fotos.'},
+    {img:'g11.webp', t:'Lentes estratificadas', x:'Naturalidade, harmonia e personalidade em cada detalhe. Um sorriso transformado sem perder a essência.'},
+    {img:'p01.webp', t:'Leve e elegante', x:'Equilíbrio e naturalidade em cada detalhe: um sorriso que combina com a personalidade da paciente.'},
+    {img:'g11b.webp', t:'Textura de perto', x:'De perfil, a lente estratificada mostra textura, brilho e translucidez de dente natural.'},
+    {img:'p08.webp', t:'Retrabalho estético', x:'Ajustar, refinar e devolver naturalidade a um sorriso que já tinha lentes.'},
+    {img:'p09.webp', t:'Dois dentes que viviam separados', x:'Eles estavam separados... até descobrirem que juntos ficavam ainda melhor.'}
+  ];
+  const grid = document.getElementById('grid'), dlg = document.getElementById('dlg');
+  posts.forEach(p => {
+    const b = document.createElement('button'); b.type = 'button'; b.className = 'tile'; b.setAttribute('aria-label', p.t);
+    const im = document.createElement('img'); im.src = p.img; im.alt = p.t; im.loading = 'lazy';
+    const s = document.createElement('span'); s.textContent = p.t;
+    b.append(im, s);
+    b.addEventListener('click', () => {
+      document.getElementById('dimg').src = p.img; document.getElementById('dimg').alt = p.t;
+      document.getElementById('dtitle').textContent = p.t; document.getElementById('dtext').textContent = p.x;
+      if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open', '');
+    });
+    grid.appendChild(b);
+  });
+  document.getElementById('dlgx').addEventListener('click', () => dlg.close());
+  document.getElementById('dcta').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  const ig = [['g05.webp','p/DfiPSagCYD1'],['g03.webp','p/DcdpSqaFVwM'],['g12.webp','p/DZlSNfJCRJP'],['p09.webp','p/DeNYyNvifBY'],['g11.webp','p/DdJ0ia4lDxq'],['p01.webp','p/DbijsgIlZho']];
+  const igg = document.getElementById('iggrid');
+  ig.forEach(([src, u]) => { const a = document.createElement('a'); a.href = 'https://www.instagram.com/dr.henrysilva/' + u + '/'; const im = document.createElement('img'); im.src = src; im.alt = 'Post do Instagram do Dr. Henry Silva'; im.loading = 'lazy'; a.appendChild(im); igg.appendChild(a); });
+  const cmp = document.getElementById('cmp'), r = document.getElementById('cmpr');
+  const setX = v => cmp.style.setProperty('--x', v + '%');
+  r.addEventListener('input', () => setX(r.value)); setX(50);
+  for (const a of document.querySelectorAll('[data-need]')) a.addEventListener('click', () => { const s = document.getElementById('f-need'); s.value = a.dataset.need; });
+  const form = document.getElementById('lead'), err = document.getElementById('f-err');
+  const tel = document.getElementById('f-tel');
+  tel.addEventListener('input', () => { let d = tel.value.replace(/\D/g, '').slice(0, 11); tel.value = d.length > 6 ? `(${d.slice(0,2)}) ${d.slice(2,7)}-${d.slice(7)}` : d.length > 2 ? `(${d.slice(0,2)}) ${d.slice(2)}` : d; });
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    const nome = document.getElementById('f-nome').value.trim(), digits = tel.value.replace(/\D/g, '');
+    if (nome.length < 2) { err.textContent = 'Digite seu nome.'; return; }
+    if (digits.length < 10) { err.textContent = 'Digite um WhatsApp com DDD.'; return; }
+    err.textContent = '';
+    const need = document.getElementById('f-need').value, unid = document.getElementById('f-unid').value;
+    const msg = `Olá! Sou ${nome} e vim pelo site do Dr. Henry. Quero agendar uma avaliação na unidade ${unid}. O que quero melhorar: ${need}. Meu WhatsApp: ${tel.value}.`;
+    const url = wa(msg);
+    track('Lead', {content_name: need, content_category: unid});
+    document.getElementById('done-link').href = url;
+    for (const el of form.querySelectorAll('label,.two,.btn[type=submit],.fine,h3:first-child')) el.style.display = 'none';
+    document.getElementById('done').classList.add('on');
+    if (window.top === window) setTimeout(() => { location.href = url; }, 400);
+  });
+  const st = document.getElementById('sticky'), book = document.getElementById('agendar');
+  let bookVisible = false;
+  const io = new IntersectionObserver(es => { bookVisible = es[0].isIntersecting; onScroll(); });
+  io.observe(book);
+  function onScroll() { st.classList.toggle('on', window.scrollY > 480 && !bookVisible); }
+  window.addEventListener('scroll', onScroll, {passive: true}); onScroll();
+  document.getElementById('yr').textContent = new Date().getFullYear();
+}
+</script>
+</body>
+</html>
