@@ -115,6 +115,15 @@ legend{font-size:14.5px;color:var(--soft);margin-bottom:8px;padding:0}
 .fc-row{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;width:100%}
 .fc-row .big{width:auto;flex:0 1 360px}
 .fc-micro{font-size:14.5px!important}
+.proofs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.proof{margin:0;border:1px solid var(--line);border-radius:20px;overflow:hidden;background:var(--bg2)}
+.pp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2px;background:var(--line)}
+.pp div{position:relative;aspect-ratio:4/5;overflow:hidden}
+.pp img{width:100%;height:100%;object-fit:cover}
+.pp span{position:absolute;left:8px;bottom:8px;font-size:12.5px;padding:4px 10px;border-radius:999px;background:rgba(0,0,0,.65)}
+.pp span.d{background:var(--gold2);color:#16110a;font-weight:600}
+.proof figcaption{padding:16px 18px 20px;color:var(--soft);font-size:15px;display:grid;gap:4px}
+.proof figcaption b{font:600 22px "Cormorant Garamond",serif;color:var(--ink)}
 /* nav */
 .nav{position:sticky;top:0;z-index:40;background:rgba(11,10,9,.88);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:10px max(5vw,16px)}
 .nav .wrap{display:flex;align-items:center;gap:20px}
@@ -267,7 +276,7 @@ footer{border-top:1px solid var(--line);padding:30px max(5vw,16px);color:var(--s
 footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-between}
 .sticky{display:none}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
-@media(max-width:960px){.hero .wrap{grid-template-columns:minmax(0,1fr);grid-template-areas:"text" "pic" "cta";row-gap:20px}.impgrid{grid-template-columns:minmax(0,1fr)}.impopts{grid-template-columns:minmax(0,1fr)}.imsteps{grid-template-columns:repeat(2,minmax(0,1fr))}.args{grid-template-columns:repeat(2,minmax(0,1fr))}.shadebox,.tables{grid-template-columns:minmax(0,1fr)}.links{display:none}.hero .wrap,.pain .wrap,.ba .wrap,.layers,.faq,.book .wrap{grid-template-columns:minmax(0,1fr)}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:minmax(0,1fr)}.rw{grid-template-columns:minmax(0,1fr)}.rw img{aspect-ratio:16/10;height:auto}.dlg{grid-template-columns:minmax(0,1fr)}.dlg img{max-height:55vh}.iggrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:960px){.proofs{grid-template-columns:minmax(0,1fr)}.pp div{aspect-ratio:1}.hero .wrap{grid-template-columns:minmax(0,1fr);grid-template-areas:"text" "pic" "cta";row-gap:20px}.impgrid{grid-template-columns:minmax(0,1fr)}.impopts{grid-template-columns:minmax(0,1fr)}.imsteps{grid-template-columns:repeat(2,minmax(0,1fr))}.args{grid-template-columns:repeat(2,minmax(0,1fr))}.shadebox,.tables{grid-template-columns:minmax(0,1fr)}.links{display:none}.hero .wrap,.pain .wrap,.ba .wrap,.layers,.faq,.book .wrap{grid-template-columns:minmax(0,1fr)}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:minmax(0,1fr)}.rw{grid-template-columns:minmax(0,1fr)}.rw img{aspect-ratio:16/10;height:auto}.dlg{grid-template-columns:minmax(0,1fr)}.dlg img{max-height:55vh}.iggrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:640px){.fc-row .btn{flex:1 1 100%}.hero{padding-top:22px;padding-bottom:40px}.hero-text{gap:14px}h1{font-size:36px}.lead{font-size:16.5px}.lx{display:none}.pic .main{aspect-ratio:16/10}.doc{left:10px;bottom:10px;padding:8px 12px 8px 8px;gap:10px}.doc img{width:40px;height:40px}.doc b{font-size:14.5px}.doc small{font-size:12px}.seal{right:10px;top:10px;font-size:12px;padding:6px 12px}.imsteps{grid-template-columns:minmax(0,1fr)}.args{grid-template-columns:minmax(0,1fr)}.opts{grid-template-columns:repeat(2,minmax(0,1fr))}.trust .wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));font-size:13.5px}.trust span{white-space:normal}th,td{padding:10px 10px;font-size:14px}td:first-child{white-space:normal}body{font-size:16.5px}.nav .btn{display:none}.about .wrap{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center}.about .txt{justify-items:center}.profile{grid-template-columns:auto minmax(0,1fr)}.profile .btn{grid-column:1/-1}.two{grid-template-columns:minmax(0,1fr)}.ctarow .btn{flex:1 1 100%}.turn{padding-left:20px}.sticky{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));background:rgba(11,10,9,.95);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .25s}.sticky.on{transform:none}.sticky .btn{min-height:50px}.sticky .gold{flex:1}.sticky .ghost{width:54px;padding:0}footer{padding-bottom:100px}}
 </style>
 </head>
@@ -280,7 +289,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
 
 <nav class="nav" aria-label="Principal"><div class="wrap">
   <a class="logo" href="#inicio"><svg aria-hidden="true"><use href="#mono"/></svg><span><b>DR. HENRY SILVA</b><small>Odontologia estética e funcional</small></span></a>
-  <div class="links"><a href="#resultados">Resultados</a><a href="#por-que">Por que fica natural</a><a href="#comparativo">Comparativo</a><a href="#implantes">Implantes</a><a href="#dr-henry">Dr. Henry</a><a href="#duvidas">Dúvidas</a></div>
+  <div class="links"><a href="#resultados">Resultados</a><a href="#por-que">Por que fica natural</a><a href="#comparativo">Antes e depois</a><a href="#implantes">Implantes</a><a href="#dr-henry">Dr. Henry</a><a href="#duvidas">Dúvidas</a></div>
   <a class="btn gold" href="#agendar">Agendar avaliação</a>
 </div></nav>
 
@@ -389,31 +398,13 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
 </div></section>
 
 <section class="band compare" id="comparativo"><div class="wrap">
-  <div class="head"><div class="kicker caps">Compare antes de decidir</div><h2>Por que lente de resina <em>estratificada?</em></h2><p>Os critérios que fazem diferença no resultado e no seu bolso a longo prazo, lado a lado.</p></div>
-  <div class="tables">
-    <div class="tw"><table>
-      <caption>Estratificada x lente de cor única</caption>
-      <thead><tr><th></th><th class="hl">Estratificada</th><th>Cor única</th></tr></thead>
-      <tbody>
-        <tr><td>Cor</td><td class="hl">Varia como no dente natural</td><td>A mesma do início ao fim</td></tr>
-        <tr><td>Ponta do dente</td><td class="hl">Translúcida</td><td>Opaca</td></tr>
-        <tr><td>Aparência</td><td class="hl">Passa por dente natural</td><td>Pode parecer dente falso</td></tr>
-        <tr><td>Brilho</td><td class="hl">Esmalte polido em camada própria</td><td>Uniforme</td></tr>
-      </tbody>
-    </table></div>
-    <div class="tw"><table>
-      <caption>Resina x porcelana</caption>
-      <thead><tr><th></th><th class="hl">Resina</th><th>Porcelana</th></tr></thead>
-      <tbody>
-        <tr><td>Onde é feita</td><td class="hl">No consultório, direto no dente</td><td>Em laboratório</td></tr>
-        <tr><td>Desgaste do dente</td><td class="hl">Mínimo ou nenhum na maioria dos casos</td><td>Costuma exigir preparo</td></tr>
-        <tr><td>Se lascar</td><td class="hl">Reparo no consultório</td><td>Em geral, troca da peça</td></tr>
-        <tr><td>Manchas</td><td>Exige polimento nas revisões</td><td class="hl">Resiste mais</td></tr>
-      </tbody>
-    </table></div>
+  <div class="head"><div class="kicker caps">Fale e mostre</div><h2>Não é promessa. <em>Veja a diferença.</em></h2><p>Casos reais do Dr. Henry, antes e depois, mesma pessoa e mesmo ângulo.</p></div>
+  <div class="proofs">
+    <figure class="proof"><div class="pp"><div><img src="c1_a.webp" alt="Antes: espaços entre os dentes da frente" loading="lazy"><span>Antes</span></div><div><img src="c1_b.webp" alt="Depois: espaços fechados com lentes de resina" loading="lazy"><span class="d">Depois</span></div></div><figcaption><b>Espaços fechados</b>Os dentes da frente ganharam tamanho e proporção, sem aparência de dente falso.</figcaption></figure>
+    <figure class="proof"><div class="pp"><div><img src="c2_a.webp" alt="Antes: dentes pequenos e desiguais" loading="lazy" style="object-position:50% 70%"><span>Antes</span></div><div><img src="c2_b.webp" alt="Depois: sorriso harmônico com lentes de resina" loading="lazy" style="object-position:50% 60%"><span class="d">Depois</span></div></div><figcaption><b>Formato harmonizado</b>Dentes de tamanhos diferentes viraram um sorriso alinhado e proporcional ao rosto.</figcaption></figure>
+    <figure class="proof"><div class="pp"><div><img src="c3_a.webp" alt="Antes: dentes de perfil, desgastados" loading="lazy"><span>Antes</span></div><div><img src="c3_b.webp" alt="Depois: lentes de resina de perfil com brilho natural" loading="lazy"><span class="d">Depois</span></div></div><figcaption><b>Natural até de perfil</b>De lado, onde lente mal feita aparece, as camadas mostram brilho e textura de dente.</figcaption></figure>
   </div>
-  <p class="note">Cada caso é diferente: na avaliação, o Dr. Henry indica o material certo para você.</p>
-  <div class="stepcta"><a class="btn gold" href="#agendar">Quero saber qual é o melhor para mim</a></div>
+  <div class="stepcta"><a class="btn gold" href="#agendar">Quero um resultado assim</a></div>
 </div></section>
 
 
