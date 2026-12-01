@@ -127,16 +127,16 @@ legend{font-size:14.5px;color:var(--soft);margin-bottom:8px;padding:0}
 .nbwrap{display:block!important}
 .about .nextbar{grid-column:1/-1;width:100%}
 .nextbar{margin-top:clamp(36px,5vw,56px);display:flex;justify-content:center;align-items:center;gap:14px 28px;flex-wrap:wrap;padding-top:28px;border-top:1px solid var(--line)}
-.ivory .nextbar{border-color:#d8cdbd}
+
 .nextbar.solo{border-top:0;padding-top:0}
 .btn.sm{min-height:48px;padding:10px 24px;font-size:15px}
 .nextlink{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:var(--soft);font-size:14px;min-height:44px}
 .nextlink span{white-space:nowrap}
 .nextlink b{color:var(--ink);font-weight:500;font-size:16px}
-.ivory .nextlink{color:var(--ivsoft)}.ivory .nextlink b{color:var(--ivink)}
+
 .nextlink i{width:32px;height:32px;border-radius:50%;border:1px solid var(--gold);display:grid;place-items:center;font-style:normal;color:var(--gold2);transition:transform .2s}
 .nextlink:hover i{transform:translateY(3px)}
-.ivory .nextlink i{color:#94702f}
+
 .stepbar{position:fixed;left:0;right:0;top:var(--navh,64px);z-index:39;background:rgba(11,10,9,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line);transform:translateY(-8px);opacity:0;transition:opacity .25s,transform .25s;pointer-events:none}
 .stepbar.on{transform:none;opacity:1;pointer-events:auto}
 .sb-in{max-width:1200px;margin:0 auto;padding:9px max(5vw,16px);display:flex;align-items:center;justify-content:space-between;gap:16px}
@@ -177,7 +177,7 @@ legend{font-size:14.5px;color:var(--soft);margin-bottom:8px;padding:0}
 .doc small{display:block;color:var(--soft);font-size:13.5px;line-height:1.3}
 .seal{position:absolute;right:14px;top:14px;background:var(--bg);border:1px solid var(--gold);border-radius:999px;padding:8px 16px;font-size:13.5px;color:var(--gold2)}
 /* pain */
-.pain{background:var(--bg2);border-block:1px solid var(--line)}
+.pain{background:var(--bg)}
 .pain .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
 .pain ul{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:14px}
 .pain li{display:flex;gap:14px;align-items:flex-start;font-size:18px}
@@ -199,7 +199,7 @@ legend{font-size:14.5px;color:var(--soft);margin-bottom:8px;padding:0}
 .cmp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
 .hint{font-size:14px;color:var(--soft);margin-top:12px;text-align:center}
 /* gallery */
-.gal{background:var(--bg2);border-block:1px solid var(--line)}
+.gal{background:var(--bg)}
 .head{display:grid;gap:16px;max-width:44em;margin-bottom:40px}
 .head p{color:var(--soft);font-size:18px}
 .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
@@ -216,9 +216,17 @@ dialog::backdrop{background:rgba(0,0,0,.82)}
 .dlg p{color:var(--soft)}
 .x{position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:50%;background:rgba(0,0,0,.65);color:#fff;border:1px solid var(--line);font-size:22px;cursor:pointer;z-index:2}
 /* ivory: why natural */
-.ivory{background:var(--ivory);color:var(--ivink)}
-.ivory em{color:#94702f}
-.ivory .soft{color:var(--ivsoft)}
+.ivory,.lt{--bg:#f4efe7;--bg2:#ffffff;--ink:#191512;--soft:#5d544a;--line:#e0d5c5;--gold2:#94702f;--gold:#b08a4a;--ivsoft:#5d544a;--ivink:#191512;background:var(--bg);color:var(--ink)}
+.dk{background:var(--bg);color:var(--ink)}
+.lt .step{background:#fff;box-shadow:0 10px 30px rgba(60,40,10,.06)}
+.lt .gets li::before{background-color:#d9b978}
+.lt .marble{display:none}
+.lt .hero-cta,.lt form{--bg:#0b0a09;--bg2:#13110f;--ink:#f3eee6;--soft:#bdb5a9;--line:#2a2621;--gold2:#e2c891;--gold:#c9a76b;color:var(--ink)}
+.lt .tw{box-shadow:0 10px 30px rgba(60,40,10,.06)}
+.lt .impopts div,.lt .rw,.lt .unit{box-shadow:0 10px 30px rgba(60,40,10,.05)}
+.lt .unit{background:#fff}
+.lt .cmp{box-shadow:0 20px 50px rgba(60,40,10,.18)}
+.soft{color:var(--soft)}
 .layers{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);align-items:center}
 .layers .duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
 .layers .duo img{border-radius:18px;aspect-ratio:4/5;object-fit:cover;width:100%}
@@ -253,12 +261,12 @@ dialog::backdrop{background:rgba(0,0,0,.82)}
 .also b{color:var(--ink);font-weight:500}
 /* faq */
 .faq{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px)}
-details{border-bottom:1px solid #d8cdbd}
+details{border-bottom:1px solid var(--line)}
 summary{cursor:pointer;list-style:none;padding:20px 40px 20px 0;font:600 22px "Cormorant Garamond",serif;position:relative;min-height:44px}
 summary::-webkit-details-marker{display:none}
-summary::after{content:"+";position:absolute;right:6px;top:16px;font:300 28px Jost,sans-serif;color:#94702f}
+summary::after{content:"+";position:absolute;right:6px;top:16px;font:300 28px Jost,sans-serif;color:var(--gold2)}
 details[open] summary::after{content:"−"}
-details p{padding:0 0 20px;color:var(--ivsoft)}
+details p{padding:0 0 20px;color:var(--soft)}
 /* form */
 .book{overflow:hidden}
 .book .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,5vw,72px);align-items:start}
@@ -352,7 +360,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
 
 <div class="trust"><div class="wrap"><span><b>CROSP</b> 154622</span><span><b>5,0</b> no Google (Mauá)</span><span><b>4.499</b> seguidores no Instagram</span><span><b>2</b> unidades: Mauá e Tatuapé</span></div></div>
 
-<section class="band pain" id="voce" data-step="1"><div class="wrap">
+<section class="band pain lt" id="voce" data-step="1"><div class="wrap">
   <div>
     <div class="kicker caps">Passo 1 de 7 · Você</div>
     <h2 style="margin-top:16px">Você também <em>esconde</em> o sorriso?</h2>
@@ -403,7 +411,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
 
 <dialog id="dlg"><button class="x" id="dlgx" aria-label="Fechar">×</button><div class="dlg"><img id="dimg" alt=""><div><h3 id="dtitle"></h3><p id="dtext"></p><a class="btn gold" href="#agendar" id="dcta">Quero um resultado assim</a></div></div></dialog>
 
-<section class="band ivory" id="por-que" data-step="3"><div class="wrap">
+<section class="band lt" id="por-que" data-step="3"><div class="wrap">
   <div class="layers">
     <svg class="tooth" viewBox="0 0 440 470" role="img" aria-label="Dente em camadas: esmalte, dentina e borda translúcida">
       <defs><linearGradient id="en" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fffdf8"/><stop offset="1" stop-color="#eadfca"/></linearGradient><linearGradient id="de" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2c697"/><stop offset="1" stop-color="#f0dfbf"/></linearGradient><linearGradient id="inc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfd8e0" stop-opacity=".1"/><stop offset="1" stop-color="#a9bacb" stop-opacity=".85"/></linearGradient><clipPath id="tc"><path d="M110 60 Q170 34 230 60 C254 160 262 300 257 382 Q254 420 222 424 L118 424 Q86 420 83 382 C78 300 86 160 110 60 Z"/></clipPath></defs>
@@ -414,7 +422,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
       <g font-family="Jost,sans-serif" fill="#191512"><text x="308" y="98" font-size="22" font-weight="600">Esmalte</text><text x="308" y="121" font-size="17" fill="#5d544a">brilho</text><text x="308" y="218" font-size="22" font-weight="600">Dentina</text><text x="308" y="241" font-size="17" fill="#5d544a">cor e corpo</text><text x="308" y="368" font-size="22" font-weight="600">Borda</text><text x="308" y="391" font-size="17" fill="#5d544a">translúcida</text></g>
     </svg>
     <div>
-      <div class="kicker caps" style="color:#94702f">Passo 3 de 7 · Por que fica natural</div>
+      <div class="kicker caps">Passo 3 de 7 · Por que fica natural</div>
       <h2 style="margin-top:16px">O segredo está nas <em>camadas.</em></h2>
       <p class="soft" style="margin-top:16px;font-size:18px">Um dente bonito de verdade tem profundidade: um corpo com cor, um esmalte que brilha e uma ponta translúcida.</p>
       <p class="soft" style="margin-top:12px;font-size:18px">Na lente <b style="color:var(--ivink);font-weight:500">estratificada</b>, o Dr. Henry aplica cada uma dessas camadas separadamente. O resultado reflete a luz como um dente natural: lindo de perto, nas fotos e em qualquer luz.</p>
@@ -446,7 +454,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
   </div>
 </section>
 
-<section class="band" id="como-funciona" data-step="5"><div class="wrap">
+<section class="band lt" id="como-funciona" data-step="5"><div class="wrap">
   <div class="head"><div class="kicker caps">Passo 5 de 7 · Como funciona</div><h2>Três passos até o seu <em>novo sorriso.</em></h2></div>
   <div class="steps">
     <div class="step"><span class="n">i.</span><h3>Avaliação e planejamento</h3><p>Exame, fotos e conversa sobre o que você quer mudar. Você sai sabendo o plano, quantos dentes e o valor do tratamento.</p></div>
@@ -455,12 +463,12 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
   </div>
 </div></section>
 
-<section class="band" style="padding-top:0"><div class="wrap">
+<section class="band lt" style="padding-top:0"><div class="wrap">
   <div class="rw"><img src="rw.webp" alt="Sorriso com lentes de resina refinadas, com brilho e textura natural"><div class="in"><div class="kicker caps">Retrabalho de lentes</div><h2>Já fez lentes e <em>não gostou?</em></h2><p>Lentes brancas demais, grossas ou sem textura podem ser refeitas. O retrabalho estético corrige cor, forma e espessura para devolver naturalidade.</p><ul><li>Cor que combina com você</li><li>Espessura e formato proporcionais</li><li>Textura e borda de dente natural</li></ul><a class="btn gold" href="#agendar" data-need="Refazer lentes antigas">Quero avaliar minhas lentes</a></div></div>
 
 </div></section>
 
-<section class="band implant" id="implantes">
+<section class="band implant lt" id="implantes">
   <svg class="marble" aria-hidden="true"><use href="#veins"/></svg>
   <div class="wrap">
     <div class="impgrid">
@@ -495,8 +503,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
   </div>
 </section>
 
-<section class="band ivory" id="duvidas" data-step="6"><div class="wrap faq">
-  <div class="head"><div class="kicker caps" style="color:#94702f">Passo 6 de 7 · Suas dúvidas</div><h2>Antes de agendar, você pode estar se <em>perguntando...</em></h2><p class="soft">Ficou outra dúvida? Pergunte no WhatsApp.</p></div>
+<section class="band dk" id="duvidas" data-step="6"><div class="wrap faq">
+  <div class="head"><div class="kicker caps">Passo 6 de 7 · Suas dúvidas</div><h2>Antes de agendar, você pode estar se <em>perguntando...</em></h2><p class="soft">Ficou outra dúvida? Pergunte no WhatsApp.</p></div>
   <div>
     <details open><summary>Lente de resina desgasta o dente?</summary><p>Na maioria dos casos de resina o desgaste é mínimo ou nenhum. Isso depende da posição e do formato dos seus dentes e é definido na avaliação.</p></details>
     <details><summary>Vai ficar com cara de dente falso?</summary><p>É exatamente isso que a técnica estratificada evita: camadas com cores e translucidez diferentes e uma cor escolhida para o seu rosto. E você vê a simulação antes da aplicação.</p></details>
@@ -511,7 +519,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
 </div>
 <div class="wrap"><div class="nextbar solo"><a class="btn gold" href="#agendar">Último passo: agendar minha avaliação</a></div></div></section>
 
-<section class="band book" id="agendamento" data-step="7">
+<section class="band book lt" id="agendamento" data-step="7">
   <svg class="marble" aria-hidden="true"><use href="#veins"/></svg>
   <div class="wrap">
     <div class="txt">
@@ -562,7 +570,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
   <div class="iggrid" id="iggrid"></div>
 </div></section>
 
-<section class="band finalcta">
+<section class="band finalcta lt">
   <div class="bgimg" style="background-image:url(hero.webp)"></div>
   <div class="wrap">
     <svg class="mono" aria-hidden="true"><use href="#mono"/></svg>
