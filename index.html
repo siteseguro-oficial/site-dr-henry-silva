@@ -43,6 +43,69 @@ p{margin:0}
 .micro span::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gold)}
 .marble{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .ctarow{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.trust{border-bottom:1px solid var(--line);padding:18px max(5vw,16px);background:var(--bg)}
+.trust .wrap{display:flex;justify-content:space-between;gap:10px 28px;flex-wrap:wrap;font-size:15px;color:var(--soft)}
+.trust span{white-space:nowrap}
+.trust b{font:600 22px "Cormorant Garamond",serif;color:var(--gold2);margin-right:4px}
+.tooth{max-width:420px;width:100%;justify-self:center}
+.args{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:clamp(40px,5vw,64px)}
+.args div{background:#fff;border:1px solid #e3d8c8;border-radius:18px;padding:22px;display:grid;gap:8px;align-content:start}
+.args .ic{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:#1b1612;color:var(--gold2);font:600 italic 20px "Cormorant Garamond",serif}
+.args h3{font-size:23px}
+.args p{color:var(--ivsoft);font-size:15.5px}
+.shadebox{margin-top:20px;background:#fff;border:1px solid #e3d8c8;border-radius:22px;padding:clamp(22px,3vw,34px);display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.shadebox h3{font-size:28px;margin-bottom:10px}
+.shade{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;align-items:end}
+.tab{display:grid;justify-items:center;gap:6px;text-align:center}
+.tab i{display:block;width:100%;max-width:70px;aspect-ratio:3/4.4;border-radius:44% 44% 30% 30%/30% 30% 52% 52%;box-shadow:inset -7px -9px 16px rgba(80,50,20,.18),inset 5px 5px 10px rgba(255,255,255,.6),0 5px 0 #e3d8c8}
+.tab b{font:600 15px Jost,sans-serif}
+.tab span{font-size:13px;color:var(--ivsoft);line-height:1.25}
+.tab.off i{box-shadow:inset 0 0 0 2px rgba(0,0,0,.06),0 5px 0 #e3d8c8}
+.tab.off b{text-decoration:line-through;color:#a05a4a}
+.tab.pick b{color:#94702f}
+.compare{background:var(--bg)}
+.tables{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:20px;background:var(--bg2)}
+table{width:100%;border-collapse:collapse;font-size:15.5px}
+caption{text-align:left;padding:20px 22px 6px;font:600 24px "Cormorant Garamond",serif;color:var(--ink)}
+th,td{padding:13px 16px;text-align:left;border-top:1px solid var(--line);vertical-align:top}
+thead th{border-top:0;font-weight:500;color:var(--soft);font-size:14px}
+td:first-child{color:var(--soft);white-space:nowrap}
+.hl{color:var(--ink)}
+th.hl{color:var(--gold2)}
+td.hl{background:rgba(201,167,107,.07)}
+.note{margin-top:16px;color:var(--soft);font-size:15px;text-align:center}
+.fhead{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.fstep{font-size:13.5px;color:var(--gold2)}
+fieldset{border:0;padding:0;margin:0;display:grid;gap:8px}
+legend{font-size:14.5px;color:var(--soft);margin-bottom:8px;padding:0}
+.opts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.two-opts{grid-template-columns:repeat(2,minmax(0,1fr))}
+.opt{position:relative;display:block}
+.opt input{position:absolute;opacity:0;pointer-events:none}
+.opt span{display:flex;align-items:center;justify-content:center;text-align:center;min-height:46px;padding:8px 10px;border:1px solid #3a342c;border-radius:12px;font-size:14.5px;color:var(--ink);cursor:pointer;line-height:1.2}
+.opt input:checked+span{border-color:var(--gold);background:rgba(201,167,107,.14);color:var(--gold2)}
+.opt input:focus-visible+span{outline:2px solid var(--gold2);outline-offset:2px}
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;color:var(--soft);cursor:pointer}
+.consent input{width:20px;height:20px;min-height:0;margin:1px 0 0;flex:none;accent-color:#c9a76b}
+.next{list-style:none;counter-reset:n;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;font-size:13px;color:var(--soft)}
+.next li{counter-increment:n;display:grid;gap:4px;text-align:center;justify-items:center}
+.next li::before{content:counter(n);width:24px;height:24px;border-radius:50%;border:1px solid var(--gold);color:var(--gold2);display:grid;place-items:center;font-size:12.5px}
+.rw img{object-position:50% 40%}
+.implant{overflow:hidden}
+.impgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);align-items:center}
+.implant .txt{display:grid;gap:20px;justify-items:start}
+.implant .txt p{color:var(--soft);font-size:18px}
+.cmp2{aspect-ratio:448/340}
+.impopts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:44px}
+.impopts div{border:1px solid var(--line);border-radius:18px;padding:22px;background:var(--bg2);display:grid;gap:8px;align-content:start}
+.impopts p{color:var(--soft);font-size:15.5px}
+.imptable{margin-top:20px}
+.imsteps{list-style:none;counter-reset:s;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.imsteps li{counter-increment:s;border-top:1px solid var(--gold);padding-top:14px;display:grid;gap:4px}
+.imsteps li::before{content:counter(s,lower-roman) ".";font:500 italic 26px "Cormorant Garamond",serif;color:var(--gold)}
+.imsteps b{font-weight:500}
+.imsteps span{color:var(--soft);font-size:15px}
 /* nav */
 .nav{position:sticky;top:0;z-index:40;background:rgba(11,10,9,.88);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:10px max(5vw,16px)}
 .nav .wrap{display:flex;align-items:center;gap:20px}
@@ -191,8 +254,8 @@ footer{border-top:1px solid var(--line);padding:30px max(5vw,16px);color:var(--s
 footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-between}
 .sticky{display:none}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
-@media(max-width:960px){.links{display:none}.hero .wrap,.pain .wrap,.ba .wrap,.layers,.faq,.book .wrap{grid-template-columns:minmax(0,1fr)}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:minmax(0,1fr)}.rw{grid-template-columns:minmax(0,1fr)}.rw img{aspect-ratio:16/10;height:auto}.dlg{grid-template-columns:minmax(0,1fr)}.dlg img{max-height:55vh}.iggrid{grid-template-columns:repeat(3,minmax(0,1fr))}.pic{margin:0 10px 30px}}
-@media(max-width:640px){body{font-size:16.5px}.nav .btn{display:none}.about .wrap{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center}.about .txt{justify-items:center}.profile{grid-template-columns:auto minmax(0,1fr)}.profile .btn{grid-column:1/-1}.two{grid-template-columns:minmax(0,1fr)}.ctarow .btn{flex:1 1 100%}.doc{left:-6px;bottom:-30px;padding:10px 14px 10px 10px}.doc img{width:46px;height:46px}.seal{right:-4px;top:-16px;font-size:12.5px}.turn{padding-left:20px}.sticky{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));background:rgba(11,10,9,.95);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .25s}.sticky.on{transform:none}.sticky .btn{min-height:50px}.sticky .gold{flex:1}.sticky .ghost{width:54px;padding:0}footer{padding-bottom:100px}}
+@media(max-width:960px){.impgrid{grid-template-columns:minmax(0,1fr)}.impopts{grid-template-columns:minmax(0,1fr)}.imsteps{grid-template-columns:repeat(2,minmax(0,1fr))}.args{grid-template-columns:repeat(2,minmax(0,1fr))}.shadebox,.tables{grid-template-columns:minmax(0,1fr)}.links{display:none}.hero .wrap,.pain .wrap,.ba .wrap,.layers,.faq,.book .wrap{grid-template-columns:minmax(0,1fr)}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:minmax(0,1fr)}.rw{grid-template-columns:minmax(0,1fr)}.rw img{aspect-ratio:16/10;height:auto}.dlg{grid-template-columns:minmax(0,1fr)}.dlg img{max-height:55vh}.iggrid{grid-template-columns:repeat(3,minmax(0,1fr))}.pic{margin:0 10px 30px}}
+@media(max-width:640px){.imsteps{grid-template-columns:minmax(0,1fr)}.args{grid-template-columns:minmax(0,1fr)}.opts{grid-template-columns:repeat(2,minmax(0,1fr))}.trust .wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));font-size:13.5px}.trust span{white-space:normal}th,td{padding:10px 10px;font-size:14px}td:first-child{white-space:normal}body{font-size:16.5px}.nav .btn{display:none}.about .wrap{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center}.about .txt{justify-items:center}.profile{grid-template-columns:auto minmax(0,1fr)}.profile .btn{grid-column:1/-1}.two{grid-template-columns:minmax(0,1fr)}.ctarow .btn{flex:1 1 100%}.doc{left:-6px;bottom:-30px;padding:10px 14px 10px 10px}.doc img{width:46px;height:46px}.seal{right:-4px;top:-16px;font-size:12.5px}.turn{padding-left:20px}.sticky{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));background:rgba(11,10,9,.95);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .25s}.sticky.on{transform:none}.sticky .btn{min-height:50px}.sticky .gold{flex:1}.sticky .ghost{width:54px;padding:0}footer{padding-bottom:100px}}
 </style>
 </head>
 <body>
@@ -204,7 +267,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
 
 <nav class="nav" aria-label="Principal"><div class="wrap">
   <a class="logo" href="#inicio"><svg aria-hidden="true"><use href="#mono"/></svg><span><b>DR. HENRY SILVA</b><small>Odontologia estética e funcional</small></span></a>
-  <div class="links"><a href="#resultados">Resultados</a><a href="#por-que">Por que fica natural</a><a href="#dr-henry">Dr. Henry</a><a href="#duvidas">Dúvidas</a></div>
+  <div class="links"><a href="#resultados">Resultados</a><a href="#por-que">Por que fica natural</a><a href="#comparativo">Comparativo</a><a href="#implantes">Implantes</a><a href="#dr-henry">Dr. Henry</a><a href="#duvidas">Dúvidas</a></div>
   <a class="btn gold" href="#agendar">Agendar avaliação</a>
 </div></nav>
 
@@ -228,6 +291,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
     </div>
   </div>
 </header>
+
+<div class="trust"><div class="wrap"><span><b>CROSP</b> 154622</span><span><b>5,0</b> no Google (Mauá)</span><span><b>4.499</b> seguidores no Instagram</span><span><b>2</b> unidades: Mauá e Tatuapé</span></div></div>
 
 <section class="band pain"><div class="wrap">
   <div>
@@ -271,19 +336,74 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
 
 <dialog id="dlg"><button class="x" id="dlgx" aria-label="Fechar">×</button><div class="dlg"><img id="dimg" alt=""><div><h3 id="dtitle"></h3><p id="dtext"></p><a class="btn gold" href="#agendar" id="dcta">Quero um resultado assim</a></div></div></dialog>
 
-<section class="band ivory" id="por-que"><div class="wrap layers">
-  <div class="duo"><img src="g11b.webp" alt="Lentes de resina vistas de perfil, com textura natural"><img src="g12c.webp" alt="Sorriso com lentes de resina de frente"></div>
-  <div>
-    <div class="kicker caps" style="color:#94702f">Por que fica natural</div>
-    <h2 style="margin-top:16px">O segredo está nas <em>camadas.</em></h2>
-    <p class="soft" style="margin-top:16px;font-size:18px">Um dente de verdade não tem uma cor só: é mais opaco perto da gengiva e translúcido na ponta. Uma lente feita de um bloco só não reproduz isso. A lente estratificada, sim.</p>
-    <div class="notes">
-      <div><h3>Cor escolhida para o seu rosto</h3><p>Tom de pele, olhos e formato do rosto definem a cor, não a cartela mais clara.</p></div>
-      <div><h3>Textura e brilho de dente natural</h3><p>A superfície é esculpida e polida para refletir a luz como um dente de verdade.</p></div>
-      <div><h3>Feita no consultório e reparável</h3><p>A resina é aplicada direto no dente e, se precisar, pode ser reparada e polida nas revisões.</p></div>
+<section class="band ivory" id="por-que"><div class="wrap">
+  <div class="layers">
+    <svg class="tooth" viewBox="0 0 440 470" role="img" aria-label="Dente em camadas: esmalte, dentina e borda translúcida">
+      <defs><linearGradient id="en" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fffdf8"/><stop offset="1" stop-color="#eadfca"/></linearGradient><linearGradient id="de" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2c697"/><stop offset="1" stop-color="#f0dfbf"/></linearGradient><linearGradient id="inc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfd8e0" stop-opacity=".1"/><stop offset="1" stop-color="#a9bacb" stop-opacity=".85"/></linearGradient><clipPath id="tc"><path d="M110 60 Q170 34 230 60 C254 160 262 300 257 382 Q254 420 222 424 L118 424 Q86 420 83 382 C78 300 86 160 110 60 Z"/></clipPath></defs>
+      <ellipse cx="170" cy="446" rx="120" ry="12" fill="#000" opacity=".12"/>
+      <g clip-path="url(#tc)"><rect x="60" y="20" width="220" height="420" fill="url(#en)"/><path d="M60 345 Q170 365 280 345 L280 440 L60 440 Z" fill="url(#inc)"/><path d="M122 82 Q170 62 218 82 C238 180 242 280 238 340 Q228 360 210 348 Q190 368 170 352 Q150 368 130 348 Q112 360 102 340 C98 280 102 180 122 82 Z" fill="url(#de)" opacity=".9"/><ellipse cx="138" cy="200" rx="12" ry="90" fill="#fff" opacity=".6"/></g>
+      <path d="M110 60 Q170 34 230 60 C254 160 262 300 257 382 Q254 420 222 424 L118 424 Q86 420 83 382 C78 300 86 160 110 60 Z" fill="none" stroke="#c9a76b" stroke-width="1.5"/>
+      <g stroke="#94702f" stroke-width="1.2" fill="#94702f"><line x1="246" y1="120" x2="300" y2="100"/><circle cx="246" cy="120" r="3.5"/><line x1="200" y1="220" x2="300" y2="220"/><circle cx="200" cy="220" r="3.5"/><line x1="220" y1="395" x2="300" y2="370"/><circle cx="220" cy="395" r="3.5"/></g>
+      <g font-family="Jost,sans-serif" fill="#191512"><text x="308" y="98" font-size="22" font-weight="600">Esmalte</text><text x="308" y="121" font-size="17" fill="#5d544a">brilho</text><text x="308" y="218" font-size="22" font-weight="600">Dentina</text><text x="308" y="241" font-size="17" fill="#5d544a">cor e corpo</text><text x="308" y="368" font-size="22" font-weight="600">Borda</text><text x="308" y="391" font-size="17" fill="#5d544a">translúcida</text></g>
+    </svg>
+    <div>
+      <div class="kicker caps" style="color:#94702f">Por que fica natural</div>
+      <h2 style="margin-top:16px">O segredo está nas <em>camadas.</em></h2>
+      <p class="soft" style="margin-top:16px;font-size:18px">Um dente de verdade não tem uma cor só: tem um corpo mais opaco, um esmalte que brilha e uma ponta translúcida. Lente feita de um bloco só tem a mesma cor de ponta a ponta, e é isso que denuncia o "dente falso".</p>
+      <p class="soft" style="margin-top:12px;font-size:18px">Na lente <b style="color:var(--ivink);font-weight:500">estratificada</b>, o Dr. Henry aplica cada uma dessas camadas separadamente. O resultado reflete a luz como um dente natural.</p>
+    </div>
+  </div>
+
+  <div class="args">
+    <div><span class="ic">1</span><h3>Parece dente de verdade</h3><p>Porque reproduz as três camadas do dente natural, em vez de uma cor única.</p></div>
+    <div><span class="ic">2</span><h3>Preserva o seu dente</h3><p>Porque, na maioria dos casos de resina, o desgaste é mínimo ou nenhum. Isso é confirmado na avaliação.</p></div>
+    <div><span class="ic">3</span><h3>Você aprova antes</h3><p>Porque a prova do sorriso mostra o formato na sua boca antes de qualquer aplicação.</p></div>
+    <div><span class="ic">4</span><h3>Tem conserto</h3><p>Porque a resina pode ser reparada e polida no consultório, sem refazer tudo.</p></div>
+  </div>
+
+  <div class="shadebox">
+    <div>
+      <h3>O sorriso certo é o seu, não o mais branco da cartela.</h3>
+      <p class="soft">A cor é escolhida pelo tom da sua pele, dos seus olhos e pelo formato do rosto. Branco demais é o primeiro sinal de lente artificial.</p>
+    </div>
+    <div class="shade" role="list" aria-label="Escala de cores de dente">
+      <div class="tab off" role="listitem"><i style="background:#fdfdfb"></i><b>BL</b><span>branco artificial</span></div>
+      <div class="tab" role="listitem"><i style="background:#f8f1e1"></i><b>B1</b><span>muito claro</span></div>
+      <div class="tab pick" role="listitem"><i style="background:#f3e7cc"></i><b>A1</b><span>claro natural</span></div>
+      <div class="tab pick" role="listitem"><i style="background:#eedcb9"></i><b>A2</b><span>natural</span></div>
+      <div class="tab" role="listitem"><i style="background:#e6cfa3"></i><b>A3</b><span>mais quente</span></div>
     </div>
   </div>
 </div></section>
+
+<section class="band compare" id="comparativo"><div class="wrap">
+  <div class="head"><div class="kicker caps">Compare antes de decidir</div><h2>Por que lente de resina <em>estratificada?</em></h2><p>Os critérios que fazem diferença no resultado e no seu bolso a longo prazo, lado a lado.</p></div>
+  <div class="tables">
+    <div class="tw"><table>
+      <caption>Estratificada x lente de cor única</caption>
+      <thead><tr><th></th><th class="hl">Estratificada</th><th>Cor única</th></tr></thead>
+      <tbody>
+        <tr><td>Cor</td><td class="hl">Varia como no dente natural</td><td>A mesma do início ao fim</td></tr>
+        <tr><td>Ponta do dente</td><td class="hl">Translúcida</td><td>Opaca</td></tr>
+        <tr><td>Aparência</td><td class="hl">Passa por dente natural</td><td>Pode parecer dente falso</td></tr>
+        <tr><td>Brilho</td><td class="hl">Esmalte polido em camada própria</td><td>Uniforme</td></tr>
+      </tbody>
+    </table></div>
+    <div class="tw"><table>
+      <caption>Resina x porcelana</caption>
+      <thead><tr><th></th><th class="hl">Resina</th><th>Porcelana</th></tr></thead>
+      <tbody>
+        <tr><td>Onde é feita</td><td class="hl">No consultório, direto no dente</td><td>Em laboratório</td></tr>
+        <tr><td>Desgaste do dente</td><td class="hl">Mínimo ou nenhum na maioria dos casos</td><td>Costuma exigir preparo</td></tr>
+        <tr><td>Se lascar</td><td class="hl">Reparo no consultório</td><td>Em geral, troca da peça</td></tr>
+        <tr><td>Manchas</td><td>Exige polimento nas revisões</td><td class="hl">Resiste mais</td></tr>
+      </tbody>
+    </table></div>
+  </div>
+  <p class="note">Cada caso é diferente: na avaliação, o Dr. Henry indica o material certo para você.</p>
+  <div class="stepcta"><a class="btn gold" href="#agendar">Quero saber qual é o melhor para mim</a></div>
+</div></section>
+
 
 <section class="band about" id="dr-henry">
   <svg class="marble" aria-hidden="true"><use href="#veins"/></svg>
@@ -310,9 +430,43 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
 </div></section>
 
 <section class="band" style="padding-top:0"><div class="wrap">
-  <div class="rw"><img src="p08.webp" alt="Lentes de resina refeitas com textura natural"><div class="in"><div class="kicker caps">Retrabalho de lentes</div><h2>Já fez lentes e <em>não gostou?</em></h2><p>Lentes brancas demais, grossas ou sem textura podem ser refeitas. O retrabalho estético corrige cor, forma e espessura para devolver naturalidade.</p><ul><li>Cor que combina com você</li><li>Espessura e formato proporcionais</li><li>Textura e borda de dente natural</li></ul><a class="btn gold" href="#agendar" data-need="Refazer lentes antigas">Quero avaliar minhas lentes</a></div></div>
-  <div class="also"><p><b>Perdeu dentes?</b> O Dr. Henry também faz implantes e protocolo, com carga imediata quando o caso permite.</p><a class="btn ghost" href="#agendar" data-need="Implantes ou protocolo">Falar sobre implantes</a></div>
+  <div class="rw"><img src="rw.webp" alt="Sorriso com lentes de resina refinadas, com brilho e textura natural"><div class="in"><div class="kicker caps">Retrabalho de lentes</div><h2>Já fez lentes e <em>não gostou?</em></h2><p>Lentes brancas demais, grossas ou sem textura podem ser refeitas. O retrabalho estético corrige cor, forma e espessura para devolver naturalidade.</p><ul><li>Cor que combina com você</li><li>Espessura e formato proporcionais</li><li>Textura e borda de dente natural</li></ul><a class="btn gold" href="#agendar" data-need="Refazer lentes antigas">Quero avaliar minhas lentes</a></div></div>
+
 </div></section>
+
+<section class="band implant" id="implantes">
+  <svg class="marble" aria-hidden="true"><use href="#veins"/></svg>
+  <div class="wrap">
+    <div class="impgrid">
+      <div>
+        <div class="cmp cmp2"><img src="imp_after.webp" alt="Depois: dentes fixos sobre implantes"><img class="top" src="imp_before.webp" alt="Antes: vários dentes perdidos"><div class="bar"></div><span class="lab lb">Antes</span><span class="lab la">Depois</span><input type="range" min="0" max="100" value="50" aria-label="Arraste para comparar antes e depois do implante"></div>
+        <p class="hint">Caso real: protocolo superior e inferior. Arraste para comparar.</p>
+      </div>
+      <div class="txt">
+        <div class="kicker caps">Implantes e protocolo</div>
+        <h2>Perdeu dentes? Volte a morder, mastigar e sorrir com dentes <em>fixos.</em></h2>
+        <p>Neste caso, o paciente foi reabilitado com protocolo em cima e embaixo: carga imediata na arcada de baixo e prótese provisória na de cima, até a definitiva. Ele queria mais do que dentes novos: queria comer sem limitação e sorrir sem vergonha.</p>
+        <a class="btn gold" href="#agendar" data-need="Implantes ou protocolo">Quero avaliar implantes</a>
+      </div>
+    </div>
+    <div class="impopts">
+      <div><h3>Implante unitário</h3><p>Repõe um dente perdido com raiz e coroa próprias, sem desgastar os dentes vizinhos.</p></div>
+      <div><h3>Protocolo</h3><p>Uma arcada inteira de dentes fixos sobre implantes, para quem perdeu vários dentes ou usa dentadura.</p></div>
+      <div><h3>Carga imediata</h3><p>Quando o osso permite, você sai com dentes provisórios fixos logo após a cirurgia.</p></div>
+    </div>
+    <div class="tw imptable"><table>
+      <caption>Implante x dentadura removível</caption>
+      <thead><tr><th></th><th class="hl">Implante ou protocolo</th><th>Dentadura removível</th></tr></thead>
+      <tbody>
+        <tr><td>No dia a dia</td><td class="hl">Fixo, não sai da boca</td><td>Precisa tirar para limpar e dormir</td></tr>
+        <tr><td>Ao mastigar</td><td class="hl">Firme, como dente natural</td><td>Pode soltar ou machucar a gengiva</td></tr>
+        <tr><td>Osso da boca</td><td class="hl">O implante ajuda a preservar o osso</td><td>O osso tende a diminuir com o tempo</td></tr>
+        <tr><td>Fala e sorriso</td><td class="hl">Sem medo de a prótese escapar</td><td>Pode mexer ao falar ou sorrir</td></tr>
+      </tbody>
+    </table></div>
+    <ol class="imsteps"><li><b>Avaliação com exame de imagem</b><span>mostra o osso disponível e a melhor solução</span></li><li><b>Planejamento</b><span>número de implantes, tipo de prótese e prazos</span></li><li><b>Cirurgia</b><span>com provisório fixo quando o caso permite carga imediata</span></li><li><b>Prótese definitiva</b><span>dentes finais ajustados à sua mordida e ao seu sorriso</span></li></ol>
+  </div>
+</section>
 
 <section class="band ivory" id="duvidas"><div class="wrap faq">
   <div class="head"><h2>Antes de agendar, você pode estar se <em>perguntando...</em></h2><p class="soft">Ficou outra dúvida? Pergunte no WhatsApp.</p></div>
@@ -322,6 +476,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
     <details><summary>Resina ou porcelana?</summary><p>A resina é aplicada no consultório, costuma exigir menos sessões e pode ser reparada. A porcelana é feita em laboratório e resiste mais a manchas. O Dr. Henry indica a melhor opção para o seu caso.</p></details>
     <details><summary>Quanto tempo dura?</summary><p>Depende dos seus hábitos e da manutenção. Polimento e revisões periódicas mantêm o brilho e a forma por anos.</p></details>
     <details><summary>Quanto custa?</summary><p>O valor depende do número de dentes e do planejamento. Ele é apresentado na avaliação, junto com o plano de tratamento.</p></details>
+    <details><summary>Dói?</summary><p>Na maioria dos casos o procedimento com resina é confortável. Quando o caso pede, usa-se anestesia local. Tudo é explicado antes de começar.</p></details>
+    <details><summary>Posso clarear os dentes depois?</summary><p>A resina não clareia. Se você quiser dentes mais claros nos dentes sem lente, o ideal é clarear antes, para a cor das lentes ser escolhida já com o novo tom.</p></details>
+    <details><summary>Quem pode fazer implante?</summary><p>A maioria dos adultos que perdeu dentes. A avaliação com exame de imagem mostra se há osso suficiente; quando falta osso, existem técnicas para recuperá-lo antes do implante.</p></details>
     <details><summary>Fiz lentes em outro lugar e não gostei. Dá para refazer?</summary><p>Sim. O retrabalho estético avalia o que pode ser ajustado ou refeito para devolver naturalidade ao sorriso.</p></details>
   </div>
 </div></section>
@@ -339,16 +496,25 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
       </div>
     </div>
     <form id="lead" novalidate>
-      <h3>Quero agendar minha avaliação</h3>
+      <div class="fhead"><h3>Quero agendar minha avaliação</h3><span class="fstep">Leva 30 segundos</span></div>
       <label>Seu nome<input id="f-nome" name="nome" autocomplete="name" placeholder="Como podemos te chamar?"></label>
-      <label>WhatsApp<input id="f-tel" name="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="(11) 90000-0000"></label>
-      <div class="two">
-        <label>O que você quer melhorar?<select id="f-need"><option>Espaços entre os dentes</option><option>Cor ou manchas</option><option>Formato ou tamanho dos dentes</option><option>Refazer lentes antigas</option><option>Implantes ou protocolo</option><option>Ainda não sei, quero avaliar</option></select></label>
-        <label>Unidade<select id="f-unid"><option>Mauá</option><option>Tatuapé</option></select></label>
-      </div>
+      <label>WhatsApp com DDD<input id="f-tel" name="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="(11) 90000-0000"></label>
+      <fieldset><legend>O que você quer melhorar?</legend><div class="opts" id="f-need">
+        <label class="opt"><input type="radio" name="need" value="Espaços entre os dentes" checked><span>Espaços</span></label>
+        <label class="opt"><input type="radio" name="need" value="Cor ou manchas"><span>Cor ou manchas</span></label>
+        <label class="opt"><input type="radio" name="need" value="Formato ou tamanho dos dentes"><span>Formato</span></label>
+        <label class="opt"><input type="radio" name="need" value="Refazer lentes antigas"><span>Refazer lentes</span></label>
+        <label class="opt"><input type="radio" name="need" value="Implantes ou protocolo"><span>Implantes</span></label>
+        <label class="opt"><input type="radio" name="need" value="Ainda não sei, quero avaliar"><span>Não sei ainda</span></label>
+      </div></fieldset>
+      <fieldset><legend>Unidade</legend><div class="opts two-opts">
+        <label class="opt"><input type="radio" name="unid" value="Mauá" checked><span>Mauá</span></label>
+        <label class="opt"><input type="radio" name="unid" value="Tatuapé"><span>Tatuapé</span></label>
+      </div></fieldset>
+      <label class="consent"><input type="checkbox" id="f-ok"><span>Autorizo o contato pelo WhatsApp para agendamento, conforme a LGPD.</span></label>
       <p class="err" id="f-err" role="alert"></p>
       <button class="btn gold" type="submit"><svg class="wa"><use href="#wa"/></svg>Agendar pelo WhatsApp</button>
-      <p class="fine">Seus dados são usados só para o agendamento.</p>
+      <ol class="next"><li>Você envia a mensagem pronta</li><li>A equipe responde com os horários</li><li>Você escolhe o melhor dia</li></ol>
       <div class="done" id="done"><h3>Tudo pronto!</h3><p>Toque no botão para enviar sua mensagem e escolher o horário.</p><a class="btn gold" id="done-link" href="#"><svg class="wa"><use href="#wa"/></svg>Abrir o WhatsApp</a></div>
     </form>
   </div>
@@ -407,10 +573,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
   const ig = [['g05.webp','p/DfiPSagCYD1'],['g03.webp','p/DcdpSqaFVwM'],['g12.webp','p/DZlSNfJCRJP'],['p09.webp','p/DeNYyNvifBY'],['g11.webp','p/DdJ0ia4lDxq'],['p01.webp','p/DbijsgIlZho']];
   const igg = document.getElementById('iggrid');
   ig.forEach(([src, u]) => { const a = document.createElement('a'); a.href = 'https://www.instagram.com/dr.henrysilva/' + u + '/'; const im = document.createElement('img'); im.src = src; im.alt = 'Post do Instagram do Dr. Henry Silva'; im.loading = 'lazy'; a.appendChild(im); igg.appendChild(a); });
-  const cmp = document.getElementById('cmp'), r = document.getElementById('cmpr');
-  const setX = v => cmp.style.setProperty('--x', v + '%');
-  r.addEventListener('input', () => setX(r.value)); setX(50);
-  for (const a of document.querySelectorAll('[data-need]')) a.addEventListener('click', () => { const s = document.getElementById('f-need'); s.value = a.dataset.need; });
+  for (const c of document.querySelectorAll('.cmp')) { const r = c.querySelector('input'); const setX = v => c.style.setProperty('--x', v + '%'); r.addEventListener('input', () => setX(r.value)); setX(50); }
+  for (const a of document.querySelectorAll('[data-need]')) a.addEventListener('click', () => { const r = document.querySelector(`input[name=need][value="${a.dataset.need}"]`); if (r) r.checked = true; });
   const form = document.getElementById('lead'), err = document.getElementById('f-err');
   const tel = document.getElementById('f-tel');
   tel.addEventListener('input', () => { let d = tel.value.replace(/\D/g, '').slice(0, 11); tel.value = d.length > 6 ? `(${d.slice(0,2)}) ${d.slice(2,7)}-${d.slice(7)}` : d.length > 2 ? `(${d.slice(0,2)}) ${d.slice(2)}` : d; });
@@ -419,13 +583,14 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
     const nome = document.getElementById('f-nome').value.trim(), digits = tel.value.replace(/\D/g, '');
     if (nome.length < 2) { err.textContent = 'Digite seu nome.'; return; }
     if (digits.length < 10) { err.textContent = 'Digite um WhatsApp com DDD.'; return; }
+    if (!document.getElementById('f-ok').checked) { err.textContent = 'Marque a autorização de contato para continuar.'; return; }
     err.textContent = '';
-    const need = document.getElementById('f-need').value, unid = document.getElementById('f-unid').value;
+    const need = document.querySelector('input[name=need]:checked').value, unid = document.querySelector('input[name=unid]:checked').value;
     const msg = `Olá! Sou ${nome} e vim pelo site do Dr. Henry. Quero agendar uma avaliação na unidade ${unid}. O que quero melhorar: ${need}. Meu WhatsApp: ${tel.value}.`;
     const url = wa(msg);
     track('Lead', {content_name: need, content_category: unid});
     document.getElementById('done-link').href = url;
-    for (const el of form.querySelectorAll('label,.two,.btn[type=submit],.fine,h3:first-child')) el.style.display = 'none';
+    for (const el of form.querySelectorAll(':scope > label, :scope > fieldset, :scope > .btn, :scope > .next, :scope > .fhead, :scope > .consent')) el.style.display = 'none';
     document.getElementById('done').classList.add('on');
     if (window.top === window) setTimeout(() => { location.href = url; }, 400);
   });
