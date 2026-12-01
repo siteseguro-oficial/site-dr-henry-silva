@@ -106,6 +106,15 @@ legend{font-size:14.5px;color:var(--soft);margin-bottom:8px;padding:0}
 .imsteps li::before{content:counter(s,lower-roman) ".";font:500 italic 26px "Cormorant Garamond",serif;color:var(--gold)}
 .imsteps b{font-weight:500}
 .imsteps span{color:var(--soft);font-size:15px}
+.finalcta{overflow:hidden;text-align:center;border-top:1px solid var(--line)}
+.finalcta .bgimg{position:absolute;inset:0;background-size:cover;background-position:center 35%;opacity:.16}
+.finalcta::after{content:"";position:absolute;inset:0;background:radial-gradient(70% 80% at 50% 50%,transparent,var(--bg) 85%);pointer-events:none}
+.finalcta .wrap{z-index:1;display:grid;justify-items:center;gap:20px;max-width:760px}
+.finalcta .mono{width:38px;height:56px;color:var(--gold2)}
+.finalcta p{color:var(--soft);font-size:18px}
+.fc-row{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;width:100%}
+.fc-row .big{width:auto;flex:0 1 360px}
+.fc-micro{font-size:14.5px!important}
 /* nav */
 .nav{position:sticky;top:0;z-index:40;background:rgba(11,10,9,.88);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:10px max(5vw,16px)}
 .nav .wrap{display:flex;align-items:center;gap:20px}
@@ -119,17 +128,21 @@ legend{font-size:14.5px;color:var(--soft);margin-bottom:8px;padding:0}
 .nav .btn{min-height:44px;padding:8px 20px;font-size:15px}
 /* hero */
 .hero{padding-top:clamp(40px,5vw,76px);overflow:hidden}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"text pic" "text cta";column-gap:clamp(28px,5vw,72px);row-gap:22px;align-items:center}
+.hero-text{grid-area:text}.pic{grid-area:pic}.hero-cta{grid-area:cta;align-self:start;display:grid;gap:12px}
+.btn.big{width:100%;min-height:60px;font-size:17px}
+.hero-cta .sub{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;font-size:14.5px;color:var(--soft)}
+.walink{display:inline-flex;align-items:center;gap:8px;color:var(--ink);text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--gold);min-height:44px}
 .hero-text{display:grid;gap:24px;justify-items:start}
 .lead{font-size:19.5px;color:var(--soft);max-width:31em}
 .pic{position:relative}
 .pic .main{border-radius:26px;overflow:hidden;border:1px solid rgba(201,167,107,.5);box-shadow:0 40px 80px rgba(0,0,0,.6);aspect-ratio:5/4}
 .pic .main img{width:100%;height:100%;object-fit:cover;object-position:50% 35%}
-.doc{position:absolute;left:-18px;bottom:-26px;display:flex;align-items:center;gap:14px;background:rgba(17,15,13,.94);border:1px solid var(--line);border-radius:18px;padding:12px 18px 12px 12px;box-shadow:0 20px 40px rgba(0,0,0,.5)}
-.doc img{width:58px;height:58px;border-radius:50%;object-fit:cover;object-position:50% 20%;border:2px solid var(--gold)}
+.doc{position:absolute;left:14px;bottom:14px;display:flex;align-items:center;gap:14px;background:rgba(17,15,13,.94);border:1px solid var(--line);border-radius:18px;padding:12px 18px 12px 12px;box-shadow:0 20px 40px rgba(0,0,0,.5)}
+.doc img{width:50px;height:50px;border-radius:50%;object-fit:cover;object-position:50% 20%;border:2px solid var(--gold)}
 .doc b{display:block;font-weight:500;font-size:16px}
 .doc small{display:block;color:var(--soft);font-size:13.5px;line-height:1.3}
-.seal{position:absolute;right:-10px;top:-18px;background:var(--bg);border:1px solid var(--gold);border-radius:999px;padding:8px 16px;font-size:13.5px;color:var(--gold2)}
+.seal{position:absolute;right:14px;top:14px;background:var(--bg);border:1px solid var(--gold);border-radius:999px;padding:8px 16px;font-size:13.5px;color:var(--gold2)}
 /* pain */
 .pain{background:var(--bg2);border-block:1px solid var(--line)}
 .pain .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
@@ -254,8 +267,8 @@ footer{border-top:1px solid var(--line);padding:30px max(5vw,16px);color:var(--s
 footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-between}
 .sticky{display:none}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
-@media(max-width:960px){.impgrid{grid-template-columns:minmax(0,1fr)}.impopts{grid-template-columns:minmax(0,1fr)}.imsteps{grid-template-columns:repeat(2,minmax(0,1fr))}.args{grid-template-columns:repeat(2,minmax(0,1fr))}.shadebox,.tables{grid-template-columns:minmax(0,1fr)}.links{display:none}.hero .wrap,.pain .wrap,.ba .wrap,.layers,.faq,.book .wrap{grid-template-columns:minmax(0,1fr)}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:minmax(0,1fr)}.rw{grid-template-columns:minmax(0,1fr)}.rw img{aspect-ratio:16/10;height:auto}.dlg{grid-template-columns:minmax(0,1fr)}.dlg img{max-height:55vh}.iggrid{grid-template-columns:repeat(3,minmax(0,1fr))}.pic{margin:0 10px 30px}}
-@media(max-width:640px){.imsteps{grid-template-columns:minmax(0,1fr)}.args{grid-template-columns:minmax(0,1fr)}.opts{grid-template-columns:repeat(2,minmax(0,1fr))}.trust .wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));font-size:13.5px}.trust span{white-space:normal}th,td{padding:10px 10px;font-size:14px}td:first-child{white-space:normal}body{font-size:16.5px}.nav .btn{display:none}.about .wrap{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center}.about .txt{justify-items:center}.profile{grid-template-columns:auto minmax(0,1fr)}.profile .btn{grid-column:1/-1}.two{grid-template-columns:minmax(0,1fr)}.ctarow .btn{flex:1 1 100%}.doc{left:-6px;bottom:-30px;padding:10px 14px 10px 10px}.doc img{width:46px;height:46px}.seal{right:-4px;top:-16px;font-size:12.5px}.turn{padding-left:20px}.sticky{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));background:rgba(11,10,9,.95);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .25s}.sticky.on{transform:none}.sticky .btn{min-height:50px}.sticky .gold{flex:1}.sticky .ghost{width:54px;padding:0}footer{padding-bottom:100px}}
+@media(max-width:960px){.hero .wrap{grid-template-columns:minmax(0,1fr);grid-template-areas:"text" "pic" "cta";row-gap:20px}.impgrid{grid-template-columns:minmax(0,1fr)}.impopts{grid-template-columns:minmax(0,1fr)}.imsteps{grid-template-columns:repeat(2,minmax(0,1fr))}.args{grid-template-columns:repeat(2,minmax(0,1fr))}.shadebox,.tables{grid-template-columns:minmax(0,1fr)}.links{display:none}.hero .wrap,.pain .wrap,.ba .wrap,.layers,.faq,.book .wrap{grid-template-columns:minmax(0,1fr)}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:minmax(0,1fr)}.rw{grid-template-columns:minmax(0,1fr)}.rw img{aspect-ratio:16/10;height:auto}.dlg{grid-template-columns:minmax(0,1fr)}.dlg img{max-height:55vh}.iggrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:640px){.fc-row .btn{flex:1 1 100%}.hero{padding-top:22px;padding-bottom:40px}.hero-text{gap:14px}h1{font-size:36px}.lead{font-size:16.5px}.lx{display:none}.pic .main{aspect-ratio:16/10}.doc{left:10px;bottom:10px;padding:8px 12px 8px 8px;gap:10px}.doc img{width:40px;height:40px}.doc b{font-size:14.5px}.doc small{font-size:12px}.seal{right:10px;top:10px;font-size:12px;padding:6px 12px}.imsteps{grid-template-columns:minmax(0,1fr)}.args{grid-template-columns:minmax(0,1fr)}.opts{grid-template-columns:repeat(2,minmax(0,1fr))}.trust .wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));font-size:13.5px}.trust span{white-space:normal}th,td{padding:10px 10px;font-size:14px}td:first-child{white-space:normal}body{font-size:16.5px}.nav .btn{display:none}.about .wrap{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center}.about .txt{justify-items:center}.profile{grid-template-columns:auto minmax(0,1fr)}.profile .btn{grid-column:1/-1}.two{grid-template-columns:minmax(0,1fr)}.ctarow .btn{flex:1 1 100%}.turn{padding-left:20px}.sticky{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));background:rgba(11,10,9,.95);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .25s}.sticky.on{transform:none}.sticky .btn{min-height:50px}.sticky .gold{flex:1}.sticky .ghost{width:54px;padding:0}footer{padding-bottom:100px}}
 </style>
 </head>
 <body>
@@ -277,17 +290,16 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
     <div class="hero-text">
       <div class="kicker caps">Lentes de resina · Mauá e Tatuapé</div>
       <h1>Lentes tão naturais que ninguém percebe que são <em>lentes.</em></h1>
-      <p class="lead">Espaços, manchas ou dentes de tamanhos diferentes? O Dr. Henry desenha um sorriso que combina com o seu rosto, feito em camadas de resina como um dente de verdade. Sem cara de dentadura, sem branco artificial.</p>
-      <div class="ctarow">
-        <a class="btn gold" href="#agendar">Quero agendar minha avaliação</a>
-        <a class="btn ghost wa-link" href="#"><svg class="wa"><use href="#wa"/></svg>Falar no WhatsApp</a>
-      </div>
-      <div class="micro"><span>Atendimento em Mauá e no Tatuapé</span><span>Agendamento pelo WhatsApp</span></div>
+      <p class="lead">Espaços, manchas ou dentes de tamanhos diferentes? <span class="lx">O Dr. Henry desenha um sorriso que combina com o seu rosto. </span>Feito em camadas de resina, como um dente de verdade. Sem branco artificial.</p>
     </div>
     <div class="pic">
       <div class="main"><img src="hero.webp" alt="Sorriso finalizado com lentes de resina feitas pelo Dr. Henry Silva"></div>
       <div class="seal">Resultado real de paciente</div>
-      <div class="doc"><img src="avatar.webp" alt="Dr. Henry Silva"><div><b>Dr. Henry Silva</b><small>CROSP 154622<br>Lentes de resina estratificadas</small></div></div>
+      <div class="doc"><img src="avatar.webp" alt="Dr. Henry Silva"><div><b>Dr. Henry Silva</b><small>CROSP 154622 · Lentes de resina</small></div></div>
+    </div>
+    <div class="hero-cta">
+      <a class="btn gold big" href="#agendar">Quero agendar minha avaliação</a>
+      <div class="sub"><a class="walink wa-link" href="#"><svg class="wa"><use href="#wa"/></svg>Prefiro falar no WhatsApp</a><span>Mauá e Tatuapé</span></div>
     </div>
   </div>
 </header>
@@ -532,6 +544,17 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
   </div>
   <div class="iggrid" id="iggrid"></div>
 </div></section>
+
+<section class="band finalcta">
+  <div class="bgimg" style="background-image:url(hero.webp)"></div>
+  <div class="wrap">
+    <svg class="mono" aria-hidden="true"><use href="#mono"/></svg>
+    <h2>Seu novo sorriso começa com uma <em>avaliação.</em></h2>
+    <p>Na avaliação, o Dr. Henry examina seus dentes, mostra o que é possível no seu caso e apresenta o plano e o valor. Você decide com calma depois de ver tudo.</p>
+    <div class="fc-row"><a class="btn gold big" href="#agendar">Agendar minha avaliação</a><a class="btn ghost wa-link" href="#"><svg class="wa"><use href="#wa"/></svg>Chamar no WhatsApp</a></div>
+    <p class="fc-micro">Unidades em Mauá e no Tatuapé · WhatsApp (11) 96942-9211</p>
+  </div>
+</section>
 
 <footer><div class="wrap"><span>© <span id="yr">2026</span> Dr. Henry Silva. Todos os direitos reservados.</span><span>Cirurgião-dentista responsável: Dr. Henry Silva · CROSP 154622</span><a href="https://www.instagram.com/dr.henrysilva/">@dr.henrysilva</a></div></footer>
 
