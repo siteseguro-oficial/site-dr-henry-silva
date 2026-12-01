@@ -17,7 +17,7 @@
    LAYOUT laptop: promise and button left, smile right; phone: promise, smile, button, with a sticky booking bar */
 :root{color-scheme:dark;--bg:#0b0a09;--bg2:#13110f;--ink:#f3eee6;--soft:#bdb5a9;--gold:#c9a76b;--gold2:#e2c891;--line:#2a2621;--ivory:#f4efe7;--ivink:#191512;--ivsoft:#5d544a}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:76px}
+html{scroll-behavior:smooth;scroll-padding-top:112px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Jost,system-ui,sans-serif;overflow-x:clip}
 img{max-width:100%;display:block}
 a{color:inherit}
@@ -124,6 +124,30 @@ legend{font-size:14.5px;color:var(--soft);margin-bottom:8px;padding:0}
 .pp span.d{background:var(--gold2);color:#16110a;font-weight:600}
 .proof figcaption{padding:16px 18px 20px;color:var(--soft);font-size:15px;display:grid;gap:4px}
 .proof figcaption b{font:600 22px "Cormorant Garamond",serif;color:var(--ink)}
+.nbwrap{display:block!important}
+.about .nextbar{grid-column:1/-1;width:100%}
+.nextbar{margin-top:clamp(36px,5vw,56px);display:flex;justify-content:center;align-items:center;gap:14px 28px;flex-wrap:wrap;padding-top:28px;border-top:1px solid var(--line)}
+.ivory .nextbar{border-color:#d8cdbd}
+.nextbar.solo{border-top:0;padding-top:0}
+.btn.sm{min-height:48px;padding:10px 24px;font-size:15px}
+.nextlink{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:var(--soft);font-size:14px;min-height:44px}
+.nextlink span{white-space:nowrap}
+.nextlink b{color:var(--ink);font-weight:500;font-size:16px}
+.ivory .nextlink{color:var(--ivsoft)}.ivory .nextlink b{color:var(--ivink)}
+.nextlink i{width:32px;height:32px;border-radius:50%;border:1px solid var(--gold);display:grid;place-items:center;font-style:normal;color:var(--gold2);transition:transform .2s}
+.nextlink:hover i{transform:translateY(3px)}
+.ivory .nextlink i{color:#94702f}
+.stepbar{position:fixed;left:0;right:0;top:var(--navh,64px);z-index:39;background:rgba(11,10,9,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line);transform:translateY(-8px);opacity:0;transition:opacity .25s,transform .25s;pointer-events:none}
+.stepbar.on{transform:none;opacity:1;pointer-events:auto}
+.sb-in{max-width:1200px;margin:0 auto;padding:9px max(5vw,16px);display:flex;align-items:center;justify-content:space-between;gap:16px}
+.sb-in p{margin:0;font-size:13.5px;color:var(--soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sb-in b{color:var(--gold2);font-weight:500;margin-left:8px}
+.sb-seg{list-style:none;margin:0;padding:0;display:flex;gap:6px;flex:0 1 340px}
+.sb-seg li{flex:1}
+.sb-seg a{display:block;height:4px;border-radius:2px;background:#3a342c;position:relative;transition:background .25s}
+.sb-seg a::after{content:"";position:absolute;inset:-12px 0}
+.sb-seg a.done{background:var(--gold)}
+.sb-seg a.cur{background:var(--gold2);box-shadow:0 0 10px rgba(226,200,145,.55)}
 /* nav */
 .nav{position:sticky;top:0;z-index:40;background:rgba(11,10,9,.88);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:10px max(5vw,16px)}
 .nav .wrap{display:flex;align-items:center;gap:20px}
@@ -289,7 +313,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
 .sticky{display:none}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 @media(max-width:960px){.book .wrap{grid-template-columns:minmax(0,1fr)}.book form{order:-1}.book .txt h2{font-size:30px}.proofs{grid-template-columns:minmax(0,1fr)}.pp div{aspect-ratio:1}.hero .wrap{grid-template-columns:minmax(0,1fr);grid-template-areas:"text" "pic" "cta";row-gap:20px}.impgrid{grid-template-columns:minmax(0,1fr)}.impopts{grid-template-columns:minmax(0,1fr)}.imsteps{grid-template-columns:repeat(2,minmax(0,1fr))}.args{grid-template-columns:repeat(2,minmax(0,1fr))}.shadebox,.tables{grid-template-columns:minmax(0,1fr)}.links{display:none}.hero .wrap,.pain .wrap,.ba .wrap,.layers,.faq,.book .wrap{grid-template-columns:minmax(0,1fr)}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:minmax(0,1fr)}.rw{grid-template-columns:minmax(0,1fr)}.rw img{aspect-ratio:16/10;height:auto}.dlg{grid-template-columns:minmax(0,1fr)}.dlg img{max-height:55vh}.iggrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:640px){.book{padding-top:28px}.fhead h3{font-size:26px}.fhead img{width:50px;height:50px}.opts span{min-height:50px}.bpic{display:none}.fc-row .btn{flex:1 1 100%}.hero{padding-top:22px;padding-bottom:40px}.hero-text{gap:14px}h1{font-size:36px}.lead{font-size:16.5px}.lx{display:none}.pic .main{aspect-ratio:16/10}.doc{left:10px;bottom:10px;padding:8px 12px 8px 8px;gap:10px}.doc img{width:40px;height:40px}.doc b{font-size:14.5px}.doc small{font-size:12px}.seal{right:10px;top:10px;font-size:12px;padding:6px 12px}.imsteps{grid-template-columns:minmax(0,1fr)}.args{grid-template-columns:minmax(0,1fr)}.opts{grid-template-columns:repeat(2,minmax(0,1fr))}.trust .wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));font-size:13.5px}.trust span{white-space:normal}th,td{padding:10px 10px;font-size:14px}td:first-child{white-space:normal}body{font-size:16.5px}.nav .btn{display:none}.about .wrap{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center}.about .txt{justify-items:center}.profile{grid-template-columns:auto minmax(0,1fr)}.profile .btn{grid-column:1/-1}.two{grid-template-columns:minmax(0,1fr)}.ctarow .btn{flex:1 1 100%}.turn{padding-left:20px}.sticky{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));background:rgba(11,10,9,.95);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .25s}.sticky.on{transform:none}.sticky .btn{min-height:50px}.sticky .gold{flex:1}.sticky .ghost{width:54px;padding:0}footer{padding-bottom:100px}}
+@media(max-width:640px){.sb-seg{flex:0 0 112px;gap:4px}.sb-in{gap:10px}.nextbar{flex-direction:column;gap:6px}.nextbar .btn{width:100%}.book{padding-top:28px}.fhead h3{font-size:26px}.fhead img{width:50px;height:50px}.opts span{min-height:50px}.bpic{display:none}.fc-row .btn{flex:1 1 100%}.hero{padding-top:22px;padding-bottom:40px}.hero-text{gap:14px}h1{font-size:36px}.lead{font-size:16.5px}.lx{display:none}.pic .main{aspect-ratio:16/10}.doc{left:10px;bottom:10px;padding:8px 12px 8px 8px;gap:10px}.doc img{width:40px;height:40px}.doc b{font-size:14.5px}.doc small{font-size:12px}.seal{right:10px;top:10px;font-size:12px;padding:6px 12px}.imsteps{grid-template-columns:minmax(0,1fr)}.args{grid-template-columns:minmax(0,1fr)}.opts{grid-template-columns:repeat(2,minmax(0,1fr))}.trust .wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));font-size:13.5px}.trust span{white-space:normal}th,td{padding:10px 10px;font-size:14px}td:first-child{white-space:normal}body{font-size:16.5px}.nav .btn{display:none}.about .wrap{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center}.about .txt{justify-items:center}.profile{grid-template-columns:auto minmax(0,1fr)}.profile .btn{grid-column:1/-1}.two{grid-template-columns:minmax(0,1fr)}.ctarow .btn{flex:1 1 100%}.turn{padding-left:20px}.sticky{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));background:rgba(11,10,9,.95);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .25s}.sticky.on{transform:none}.sticky .btn{min-height:50px}.sticky .gold{flex:1}.sticky .ghost{width:54px;padding:0}footer{padding-bottom:100px}}
 </style>
 </head>
 <body>
@@ -301,7 +325,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
 
 <nav class="nav" aria-label="Principal"><div class="wrap">
   <a class="logo" href="#inicio"><svg aria-hidden="true"><use href="#mono"/></svg><span><b>DR. HENRY SILVA</b><small>Odontologia estética e funcional</small></span></a>
-  <div class="links"><a href="#resultados">Resultados</a><a href="#por-que">Por que fica natural</a><a href="#comparativo">Antes e depois</a><a href="#implantes">Implantes</a><a href="#dr-henry">Dr. Henry</a><a href="#duvidas">Dúvidas</a></div>
+  <div class="links"><a href="#antes-depois">Resultados</a><a href="#por-que">Por que é natural</a><a href="#dr-henry">Dr. Henry</a><a href="#como-funciona">Como funciona</a><a href="#implantes">Implantes</a><a href="#duvidas">Dúvidas</a></div>
   <a class="btn gold" href="#agendar">Agendar avaliação</a>
 </div></nav>
 
@@ -324,12 +348,14 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
     </div>
   </div>
 </header>
+<div class="stepbar" id="stepbar"><div class="sb-in"><p><span id="sb-n">Passo 1 de 7</span><b id="sb-l">Você</b></p><ol class="sb-seg"><li><a href="#voce" data-s="1" aria-label="Passo 1: Você"></a></li><li><a href="#antes-depois" data-s="2" aria-label="Passo 2: O resultado"></a></li><li><a href="#por-que" data-s="3" aria-label="Passo 3: Por que fica natural"></a></li><li><a href="#dr-henry" data-s="4" aria-label="Passo 4: Quem vai cuidar de você"></a></li><li><a href="#como-funciona" data-s="5" aria-label="Passo 5: Como funciona"></a></li><li><a href="#duvidas" data-s="6" aria-label="Passo 6: Suas dúvidas"></a></li><li><a href="#agendar" data-s="7" aria-label="Passo 7: Agende sua avaliação"></a></li></ol></div></div>
 
 <div class="trust"><div class="wrap"><span><b>CROSP</b> 154622</span><span><b>5,0</b> no Google (Mauá)</span><span><b>4.499</b> seguidores no Instagram</span><span><b>2</b> unidades: Mauá e Tatuapé</span></div></div>
 
-<section class="band pain"><div class="wrap">
+<section class="band pain" id="voce" data-step="1"><div class="wrap">
   <div>
-    <h2>Você também <em>esconde</em> o sorriso?</h2>
+    <div class="kicker caps">Passo 1 de 7 · Você</div>
+    <h2 style="margin-top:16px">Você também <em>esconde</em> o sorriso?</h2>
     <ul>
       <li>Sorri de boca fechada nas fotos</li>
       <li>Coloca a mão na frente da boca quando dá risada</li>
@@ -341,18 +367,17 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
     <h3>Agora imagine o contrário.</h3>
     <p>Sorrir nas fotos sem pensar duas vezes. Dar risada de boca aberta. Receber elogio pelo sorriso.</p>
     <p><b>É isso que as lentes de resina estratificadas do Dr. Henry entregam:</b> camadas de cor, brilho e translucidez aplicadas uma a uma, para um sorriso bonito que parece seu, do jeito que você sempre quis.</p>
-    <div class="ctarow" style="margin-top:6px"><a class="btn gold" href="#agendar">Quero avaliar meu sorriso</a></div>
   </div>
-</div></section>
+</div>
+  <div class="wrap nbwrap"><div class="nextbar"><a class="btn gold sm" href="#agendar">Agendar avaliação</a><a class="nextlink" href="#antes-depois"><span>Próximo passo</span><b>Veja o resultado</b><i aria-hidden="true">↓</i></a></div></div></section>
 
-<section class="band ba" id="antes-depois">
+<section class="band ba" id="antes-depois" data-step="2">
   <svg class="marble" aria-hidden="true"><use href="#veins"/></svg>
   <div class="wrap">
     <div class="txt">
-      <div class="kicker caps">Antes e depois</div>
+      <div class="kicker caps">Passo 2 de 7 · O resultado</div>
       <h2>De dentes manchados e desiguais a um sorriso que <em>brilha.</em></h2>
       <p>Mesma paciente, mesmo ângulo. Cor uniforme, formato harmônico e o brilho de um dente natural: um sorriso que dá vontade de mostrar.</p>
-      <a class="btn gold" href="#agendar">Quero um resultado assim</a>
     </div>
     <div>
       <div class="cmp" id="cmp"><img src="after.webp" alt="Depois: sorriso com lentes de resina finalizadas"><img class="top" src="before.webp" alt="Antes: dentes manchados e desiguais"><div class="bar"></div><span class="lab lb">Antes</span><span class="lab la">Depois</span><input type="range" min="0" max="100" value="50" id="cmpr" aria-label="Arraste para comparar antes e depois"></div>
@@ -361,15 +386,24 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
   </div>
 </section>
 
+<section class="band compare" id="comparativo"><div class="wrap">
+  <div class="head"><div class="kicker caps">Mais casos reais</div><h2>Não é promessa. <em>Veja a diferença.</em></h2><p>Casos reais do Dr. Henry, antes e depois, mesma pessoa e mesmo ângulo.</p></div>
+  <div class="proofs">
+    <figure class="proof"><div class="pp"><div><img src="c1_a.webp" alt="Antes: espaços entre os dentes da frente" loading="lazy"><span>Antes</span></div><div><img src="c1_b.webp" alt="Depois: espaços fechados com lentes de resina" loading="lazy"><span class="d">Depois</span></div></div><figcaption><b>Espaços fechados</b>Os dentes da frente ganharam tamanho, proporção e um sorriso cheio de confiança.</figcaption></figure>
+    <figure class="proof"><div class="pp"><div><img src="c2_a.webp" alt="Antes: dentes pequenos e desiguais" loading="lazy" style="object-position:50% 70%"><span>Antes</span></div><div><img src="c2_b.webp" alt="Depois: sorriso harmônico com lentes de resina" loading="lazy" style="object-position:50% 60%"><span class="d">Depois</span></div></div><figcaption><b>Formato harmonizado</b>Dentes de tamanhos diferentes viraram um sorriso alinhado e proporcional ao rosto.</figcaption></figure>
+    <figure class="proof"><div class="pp"><div><img src="c3_a.webp" alt="Antes: dentes de perfil, desgastados" loading="lazy"><span>Antes</span></div><div><img src="c3_b.webp" alt="Depois: lentes de resina de perfil com brilho natural" loading="lazy"><span class="d">Depois</span></div></div><figcaption><b>Lindo de todos os ângulos</b>De frente ou de perfil, brilho e textura de dente de verdade.</figcaption></figure>
+  </div>
+</div></section>
+
 <section class="band gal" id="resultados"><div class="wrap">
   <div class="head"><div class="kicker caps">Resultados reais</div><h2>Cada sorriso planejado para o rosto de <em>quem sorri.</em></h2><p>Todos os casos abaixo são pacientes do Dr. Henry, publicados no perfil dele. Toque para ver de perto.</p></div>
   <div class="grid" id="grid"></div>
-  <div class="galcta"><a class="btn gold" href="#agendar">Quero transformar meu sorriso</a></div>
+  <div class="nextbar"><a class="btn gold sm" href="#agendar">Agendar avaliação</a><a class="nextlink" href="#por-que"><span>Próximo passo</span><b>Por que fica tão natural</b><i aria-hidden="true">↓</i></a></div>
 </div></section>
 
 <dialog id="dlg"><button class="x" id="dlgx" aria-label="Fechar">×</button><div class="dlg"><img id="dimg" alt=""><div><h3 id="dtitle"></h3><p id="dtext"></p><a class="btn gold" href="#agendar" id="dcta">Quero um resultado assim</a></div></div></dialog>
 
-<section class="band ivory" id="por-que"><div class="wrap">
+<section class="band ivory" id="por-que" data-step="3"><div class="wrap">
   <div class="layers">
     <svg class="tooth" viewBox="0 0 440 470" role="img" aria-label="Dente em camadas: esmalte, dentina e borda translúcida">
       <defs><linearGradient id="en" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fffdf8"/><stop offset="1" stop-color="#eadfca"/></linearGradient><linearGradient id="de" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2c697"/><stop offset="1" stop-color="#f0dfbf"/></linearGradient><linearGradient id="inc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfd8e0" stop-opacity=".1"/><stop offset="1" stop-color="#a9bacb" stop-opacity=".85"/></linearGradient><clipPath id="tc"><path d="M110 60 Q170 34 230 60 C254 160 262 300 257 382 Q254 420 222 424 L118 424 Q86 420 83 382 C78 300 86 160 110 60 Z"/></clipPath></defs>
@@ -380,7 +414,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
       <g font-family="Jost,sans-serif" fill="#191512"><text x="308" y="98" font-size="22" font-weight="600">Esmalte</text><text x="308" y="121" font-size="17" fill="#5d544a">brilho</text><text x="308" y="218" font-size="22" font-weight="600">Dentina</text><text x="308" y="241" font-size="17" fill="#5d544a">cor e corpo</text><text x="308" y="368" font-size="22" font-weight="600">Borda</text><text x="308" y="391" font-size="17" fill="#5d544a">translúcida</text></g>
     </svg>
     <div>
-      <div class="kicker caps" style="color:#94702f">Por que fica natural</div>
+      <div class="kicker caps" style="color:#94702f">Passo 3 de 7 · Por que fica natural</div>
       <h2 style="margin-top:16px">O segredo está nas <em>camadas.</em></h2>
       <p class="soft" style="margin-top:16px;font-size:18px">Um dente bonito de verdade tem profundidade: um corpo com cor, um esmalte que brilha e uma ponta translúcida.</p>
       <p class="soft" style="margin-top:12px;font-size:18px">Na lente <b style="color:var(--ivink);font-weight:500">estratificada</b>, o Dr. Henry aplica cada uma dessas camadas separadamente. O resultado reflete a luz como um dente natural: lindo de perto, nas fotos e em qualquer luz.</p>
@@ -394,41 +428,31 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
     <div><span class="ic">4</span><h3>Fácil de manter</h3><p>Porque polimento e pequenos ajustes no consultório mantêm o brilho do seu sorriso.</p></div>
   </div>
 
+<div class="nextbar"><a class="btn gold sm" href="#agendar">Agendar avaliação</a><a class="nextlink" href="#dr-henry"><span>Próximo passo</span><b>Quem vai cuidar de você</b><i aria-hidden="true">↓</i></a></div>
 </div></section>
 
-<section class="band compare" id="comparativo"><div class="wrap">
-  <div class="head"><div class="kicker caps">Fale e mostre</div><h2>Não é promessa. <em>Veja a diferença.</em></h2><p>Casos reais do Dr. Henry, antes e depois, mesma pessoa e mesmo ângulo.</p></div>
-  <div class="proofs">
-    <figure class="proof"><div class="pp"><div><img src="c1_a.webp" alt="Antes: espaços entre os dentes da frente" loading="lazy"><span>Antes</span></div><div><img src="c1_b.webp" alt="Depois: espaços fechados com lentes de resina" loading="lazy"><span class="d">Depois</span></div></div><figcaption><b>Espaços fechados</b>Os dentes da frente ganharam tamanho, proporção e um sorriso cheio de confiança.</figcaption></figure>
-    <figure class="proof"><div class="pp"><div><img src="c2_a.webp" alt="Antes: dentes pequenos e desiguais" loading="lazy" style="object-position:50% 70%"><span>Antes</span></div><div><img src="c2_b.webp" alt="Depois: sorriso harmônico com lentes de resina" loading="lazy" style="object-position:50% 60%"><span class="d">Depois</span></div></div><figcaption><b>Formato harmonizado</b>Dentes de tamanhos diferentes viraram um sorriso alinhado e proporcional ao rosto.</figcaption></figure>
-    <figure class="proof"><div class="pp"><div><img src="c3_a.webp" alt="Antes: dentes de perfil, desgastados" loading="lazy"><span>Antes</span></div><div><img src="c3_b.webp" alt="Depois: lentes de resina de perfil com brilho natural" loading="lazy"><span class="d">Depois</span></div></div><figcaption><b>Lindo de todos os ângulos</b>De frente ou de perfil, brilho e textura de dente de verdade.</figcaption></figure>
-  </div>
-  <div class="stepcta"><a class="btn gold" href="#agendar">Quero um resultado assim</a></div>
-</div></section>
-
-
-<section class="band about" id="dr-henry">
+<section class="band about" id="dr-henry" data-step="4">
   <svg class="marble" aria-hidden="true"><use href="#veins"/></svg>
   <div class="wrap">
     <div class="portrait"><img src="avatar.webp" alt="Dr. Henry Silva"></div>
     <div class="txt">
-      <div class="kicker caps">Quem vai cuidar do seu sorriso</div>
+      <div class="kicker caps">Passo 4 de 7 · Quem vai cuidar de você</div>
       <h2>Dr. Henry <em>Silva</em></h2>
       <p>Cirurgião-dentista, CROSP 154622, com atendimento em Mauá e no Tatuapé. A rotina dele é dedicada às lentes de resina estratificadas, ao retrabalho de lentes que não ficaram boas e à reabilitação com implantes.</p>
       <p>No consultório, o clima é leve: você entende cada etapa, vê a simulação antes de aplicar e participa da escolha de cor e formato. Até a playlist quem escolhe é o paciente.</p>
       <div class="sign"><svg aria-hidden="true"><use href="#mono"/></svg><span>Odontologia estética e funcional</span></div>
     </div>
+    <div class="nextbar"><a class="btn gold sm" href="#agendar">Agendar avaliação</a><a class="nextlink" href="#como-funciona"><span>Próximo passo</span><b>Como funciona o tratamento</b><i aria-hidden="true">↓</i></a></div>
   </div>
 </section>
 
-<section class="band" style="padding-top:0"><div class="wrap">
-  <div class="head"><div class="kicker caps">Como funciona</div><h2>Três passos até o seu <em>novo sorriso.</em></h2></div>
+<section class="band" id="como-funciona" data-step="5"><div class="wrap">
+  <div class="head"><div class="kicker caps">Passo 5 de 7 · Como funciona</div><h2>Três passos até o seu <em>novo sorriso.</em></h2></div>
   <div class="steps">
     <div class="step"><span class="n">i.</span><h3>Avaliação e planejamento</h3><p>Exame, fotos e conversa sobre o que você quer mudar. Você sai sabendo o plano, quantos dentes e o valor do tratamento.</p></div>
     <div class="step"><span class="n">ii.</span><h3>Prova do sorriso</h3><p>Antes de qualquer aplicação, você vê uma simulação do formato na sua boca e opina sobre tamanho e contorno.</p></div>
     <div class="step"><span class="n">iii.</span><h3>Aplicação e acabamento</h3><p>As camadas de resina são aplicadas, esculpidas e polidas. Depois, revisões para manter forma e brilho.</p></div>
   </div>
-  <div class="stepcta"><a class="btn gold" href="#agendar">Começar pela avaliação</a></div>
 </div></section>
 
 <section class="band" style="padding-top:0"><div class="wrap">
@@ -467,11 +491,12 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
       </tbody>
     </table></div>
     <ol class="imsteps"><li><b>Avaliação com exame de imagem</b><span>mostra o osso disponível e a melhor solução</span></li><li><b>Planejamento</b><span>número de implantes, tipo de prótese e prazos</span></li><li><b>Cirurgia</b><span>com provisório fixo quando o caso permite carga imediata</span></li><li><b>Prótese definitiva</b><span>dentes finais ajustados à sua mordida e ao seu sorriso</span></li></ol>
+    <div class="nextbar"><a class="btn gold sm" href="#agendar">Agendar avaliação</a><a class="nextlink" href="#duvidas"><span>Próximo passo</span><b>Tire suas dúvidas</b><i aria-hidden="true">↓</i></a></div>
   </div>
 </section>
 
-<section class="band ivory" id="duvidas"><div class="wrap faq">
-  <div class="head"><h2>Antes de agendar, você pode estar se <em>perguntando...</em></h2><p class="soft">Ficou outra dúvida? Pergunte no WhatsApp.</p></div>
+<section class="band ivory" id="duvidas" data-step="6"><div class="wrap faq">
+  <div class="head"><div class="kicker caps" style="color:#94702f">Passo 6 de 7 · Suas dúvidas</div><h2>Antes de agendar, você pode estar se <em>perguntando...</em></h2><p class="soft">Ficou outra dúvida? Pergunte no WhatsApp.</p></div>
   <div>
     <details open><summary>Lente de resina desgasta o dente?</summary><p>Na maioria dos casos de resina o desgaste é mínimo ou nenhum. Isso depende da posição e do formato dos seus dentes e é definido na avaliação.</p></details>
     <details><summary>Vai ficar com cara de dente falso?</summary><p>É exatamente isso que a técnica estratificada evita: camadas com cores e translucidez diferentes e uma cor escolhida para o seu rosto. E você vê a simulação antes da aplicação.</p></details>
@@ -483,13 +508,14 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
     <details><summary>Quem pode fazer implante?</summary><p>A maioria dos adultos que perdeu dentes. A avaliação com exame de imagem mostra se há osso suficiente; quando falta osso, existem técnicas para recuperá-lo antes do implante.</p></details>
     <details><summary>Fiz lentes em outro lugar e não gostei. Dá para refazer?</summary><p>Sim. O retrabalho estético avalia o que pode ser ajustado ou refeito para devolver naturalidade ao sorriso.</p></details>
   </div>
-</div></section>
+</div>
+<div class="wrap"><div class="nextbar solo"><a class="btn gold" href="#agendar">Último passo: agendar minha avaliação</a></div></div></section>
 
-<section class="band book" id="agendamento">
+<section class="band book" id="agendamento" data-step="7">
   <svg class="marble" aria-hidden="true"><use href="#veins"/></svg>
   <div class="wrap">
     <div class="txt">
-      <div class="kicker caps">Agende sua avaliação</div>
+      <div class="kicker caps">Passo 7 de 7 · Agende sua avaliação</div>
       <h2>O sorriso que você esconde pode ser o que você vai querer <em>mostrar.</em></h2>
       <div class="bpic"><img src="c1_b.webp" alt="Sorriso finalizado com lentes de resina" loading="lazy"><img src="c2_b.webp" alt="Sorriso harmonizado com lentes de resina" loading="lazy"></div>
       <ul class="gets"><li>Análise do seu sorriso com o Dr. Henry</li><li>Indicação do melhor material para o seu caso</li><li>Plano e valor do tratamento, para decidir com calma</li></ul>
@@ -615,6 +641,23 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
     if (matchMedia('(min-width: 961px)').matches) setTimeout(() => document.getElementById('f-nome').focus({preventScroll: true}), 600);
     track('ViewContent', {content_name: 'formulario'});
   });
+  const stepEls = [...document.querySelectorAll('section[data-step]')], segA = [...document.querySelectorAll('.sb-seg a')];
+  const sbar = document.getElementById('stepbar'), heroEl = document.querySelector('.hero'), navEl = document.querySelector('.nav');
+  const names = ['Você','O resultado','Por que fica natural','Quem vai cuidar de você','Como funciona','Suas dúvidas','Agende sua avaliação'];
+  let lastStep = -1;
+  function stepUpd() {
+    document.documentElement.style.setProperty('--navh', navEl.offsetHeight + 'px');
+    const mark = innerHeight * 0.4; let cur = 0;
+    stepEls.forEach((el, i) => { if (el.getBoundingClientRect().top < mark) cur = i; });
+    sbar.classList.toggle('on', heroEl.getBoundingClientRect().bottom < 80);
+    if (cur !== lastStep) {
+      lastStep = cur;
+      document.getElementById('sb-n').textContent = `Passo ${cur + 1} de ${stepEls.length}`;
+      document.getElementById('sb-l').textContent = names[cur] || '';
+      segA.forEach((a, i) => { a.classList.toggle('done', i < cur); a.classList.toggle('cur', i === cur); });
+    }
+  }
+  window.addEventListener('scroll', stepUpd, {passive: true}); window.addEventListener('resize', stepUpd); stepUpd();
   const st = document.getElementById('sticky'), book = document.getElementById('agendar');
   let bookVisible = false;
   const io = new IntersectionObserver(es => { bookVisible = es[0].isIntersecting; onScroll(); });
