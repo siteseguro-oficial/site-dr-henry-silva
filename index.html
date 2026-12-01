@@ -237,7 +237,7 @@ details[open] summary::after{content:"−"}
 details p{padding:0 0 20px;color:var(--ivsoft)}
 /* form */
 .book{overflow:hidden}
-.book .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.book .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,5vw,72px);align-items:start}
 .book .txt{display:grid;gap:20px}
 .book .txt p{color:var(--soft);font-size:18px}
 .units{display:grid;gap:12px;margin-top:6px}
@@ -245,8 +245,20 @@ details p{padding:0 0 20px;color:var(--ivsoft)}
 .unit b{font-weight:500}
 .unit p{font-size:15px!important}
 .unit a{color:var(--gold2);text-decoration:none;font-size:15px}
-form{background:var(--bg2);border:1px solid rgba(201,167,107,.45);border-radius:24px;padding:clamp(22px,3vw,36px);display:grid;gap:16px;box-shadow:0 30px 60px rgba(0,0,0,.5)}
-form h3{font-size:30px}
+form{position:relative;scroll-margin-top:8px;background:linear-gradient(180deg,#1a1713,#12100e);border:1px solid rgba(201,167,107,.55);border-radius:26px;padding:clamp(20px,3vw,36px);display:grid;gap:18px;box-shadow:0 30px 70px rgba(0,0,0,.55),0 0 0 6px rgba(201,167,107,.06);transition:box-shadow .4s}
+form.pulse{box-shadow:0 30px 70px rgba(0,0,0,.55),0 0 0 6px rgba(201,167,107,.45)}
+.fhead{display:flex!important;flex-wrap:nowrap!important;gap:14px;align-items:center}
+.fhead img{width:58px;height:58px;border-radius:50%;object-fit:cover;object-position:50% 20%;border:2px solid var(--gold);flex:none}
+.fhead h3{font-size:30px}
+.fhead p{color:var(--soft);font-size:14.5px;line-height:1.4;margin-top:4px}
+.bpic{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.bpic img{border-radius:16px;aspect-ratio:4/3;object-fit:cover;width:100%;border:1px solid var(--line)}
+.gets{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.gets li{display:flex;gap:12px;align-items:flex-start;font-size:16.5px}
+.gets li::before{content:"";flex:none;width:20px;height:20px;margin-top:3px;border-radius:50%;background:var(--gold2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='m6 12 4 4 8-8' fill='none' stroke='%2316110a' stroke-width='3'/%3E%3C/svg%3E") center/13px no-repeat}
+input{font-size:16px}
+form label>input{min-height:54px}
+
 label{display:grid;gap:6px;font-size:14.5px;color:var(--soft)}
 input,select{font:16px Jost,sans-serif;color:var(--ink);background:#0d0c0a;border:1px solid #3a342c;border-radius:12px;padding:13px 14px;min-height:50px;width:100%}
 select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='m6 9 6 6 6-6' fill='none' stroke='%23c9a76b' stroke-width='2'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;background-size:18px;padding-right:40px}
@@ -276,8 +288,8 @@ footer{border-top:1px solid var(--line);padding:30px max(5vw,16px);color:var(--s
 footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-between}
 .sticky{display:none}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
-@media(max-width:960px){.proofs{grid-template-columns:minmax(0,1fr)}.pp div{aspect-ratio:1}.hero .wrap{grid-template-columns:minmax(0,1fr);grid-template-areas:"text" "pic" "cta";row-gap:20px}.impgrid{grid-template-columns:minmax(0,1fr)}.impopts{grid-template-columns:minmax(0,1fr)}.imsteps{grid-template-columns:repeat(2,minmax(0,1fr))}.args{grid-template-columns:repeat(2,minmax(0,1fr))}.shadebox,.tables{grid-template-columns:minmax(0,1fr)}.links{display:none}.hero .wrap,.pain .wrap,.ba .wrap,.layers,.faq,.book .wrap{grid-template-columns:minmax(0,1fr)}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:minmax(0,1fr)}.rw{grid-template-columns:minmax(0,1fr)}.rw img{aspect-ratio:16/10;height:auto}.dlg{grid-template-columns:minmax(0,1fr)}.dlg img{max-height:55vh}.iggrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:640px){.fc-row .btn{flex:1 1 100%}.hero{padding-top:22px;padding-bottom:40px}.hero-text{gap:14px}h1{font-size:36px}.lead{font-size:16.5px}.lx{display:none}.pic .main{aspect-ratio:16/10}.doc{left:10px;bottom:10px;padding:8px 12px 8px 8px;gap:10px}.doc img{width:40px;height:40px}.doc b{font-size:14.5px}.doc small{font-size:12px}.seal{right:10px;top:10px;font-size:12px;padding:6px 12px}.imsteps{grid-template-columns:minmax(0,1fr)}.args{grid-template-columns:minmax(0,1fr)}.opts{grid-template-columns:repeat(2,minmax(0,1fr))}.trust .wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));font-size:13.5px}.trust span{white-space:normal}th,td{padding:10px 10px;font-size:14px}td:first-child{white-space:normal}body{font-size:16.5px}.nav .btn{display:none}.about .wrap{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center}.about .txt{justify-items:center}.profile{grid-template-columns:auto minmax(0,1fr)}.profile .btn{grid-column:1/-1}.two{grid-template-columns:minmax(0,1fr)}.ctarow .btn{flex:1 1 100%}.turn{padding-left:20px}.sticky{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));background:rgba(11,10,9,.95);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .25s}.sticky.on{transform:none}.sticky .btn{min-height:50px}.sticky .gold{flex:1}.sticky .ghost{width:54px;padding:0}footer{padding-bottom:100px}}
+@media(max-width:960px){.book .wrap{grid-template-columns:minmax(0,1fr)}.book form{order:-1}.book .txt h2{font-size:30px}.proofs{grid-template-columns:minmax(0,1fr)}.pp div{aspect-ratio:1}.hero .wrap{grid-template-columns:minmax(0,1fr);grid-template-areas:"text" "pic" "cta";row-gap:20px}.impgrid{grid-template-columns:minmax(0,1fr)}.impopts{grid-template-columns:minmax(0,1fr)}.imsteps{grid-template-columns:repeat(2,minmax(0,1fr))}.args{grid-template-columns:repeat(2,minmax(0,1fr))}.shadebox,.tables{grid-template-columns:minmax(0,1fr)}.links{display:none}.hero .wrap,.pain .wrap,.ba .wrap,.layers,.faq,.book .wrap{grid-template-columns:minmax(0,1fr)}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:minmax(0,1fr)}.rw{grid-template-columns:minmax(0,1fr)}.rw img{aspect-ratio:16/10;height:auto}.dlg{grid-template-columns:minmax(0,1fr)}.dlg img{max-height:55vh}.iggrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:640px){.book{padding-top:28px}.fhead h3{font-size:26px}.fhead img{width:50px;height:50px}.opts span{min-height:50px}.bpic{display:none}.fc-row .btn{flex:1 1 100%}.hero{padding-top:22px;padding-bottom:40px}.hero-text{gap:14px}h1{font-size:36px}.lead{font-size:16.5px}.lx{display:none}.pic .main{aspect-ratio:16/10}.doc{left:10px;bottom:10px;padding:8px 12px 8px 8px;gap:10px}.doc img{width:40px;height:40px}.doc b{font-size:14.5px}.doc small{font-size:12px}.seal{right:10px;top:10px;font-size:12px;padding:6px 12px}.imsteps{grid-template-columns:minmax(0,1fr)}.args{grid-template-columns:minmax(0,1fr)}.opts{grid-template-columns:repeat(2,minmax(0,1fr))}.trust .wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));font-size:13.5px}.trust span{white-space:normal}th,td{padding:10px 10px;font-size:14px}td:first-child{white-space:normal}body{font-size:16.5px}.nav .btn{display:none}.about .wrap{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center}.about .txt{justify-items:center}.profile{grid-template-columns:auto minmax(0,1fr)}.profile .btn{grid-column:1/-1}.two{grid-template-columns:minmax(0,1fr)}.ctarow .btn{flex:1 1 100%}.turn{padding-left:20px}.sticky{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));background:rgba(11,10,9,.95);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .25s}.sticky.on{transform:none}.sticky .btn{min-height:50px}.sticky .gold{flex:1}.sticky .ghost{width:54px;padding:0}footer{padding-bottom:100px}}
 </style>
 </head>
 <body>
@@ -486,20 +498,21 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
   </div>
 </div></section>
 
-<section class="band book" id="agendar">
+<section class="band book" id="agendamento">
   <svg class="marble" aria-hidden="true"><use href="#veins"/></svg>
   <div class="wrap">
     <div class="txt">
       <div class="kicker caps">Agende sua avaliação</div>
       <h2>O sorriso que você esconde pode ser o que você vai querer <em>mostrar.</em></h2>
-      <p>Preencha em 30 segundos. A equipe do Dr. Henry continua a conversa pelo WhatsApp para encontrar o melhor horário para você.</p>
+      <div class="bpic"><img src="c1_b.webp" alt="Sorriso finalizado com lentes de resina" loading="lazy"><img src="c2_b.webp" alt="Sorriso harmonizado com lentes de resina" loading="lazy"></div>
+      <ul class="gets"><li>Análise do seu sorriso com o Dr. Henry</li><li>Indicação do melhor material para o seu caso</li><li>Plano e valor do tratamento, para decidir com calma</li></ul>
       <div class="units">
         <div class="unit"><div><b>Mauá</b><p>Vila Bocaina, Mauá, SP, CEP 09310-030</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Clinica+Odontol%C3%B3gica+Dr.+Henry+Silva+Mau%C3%A1">Ver no mapa →</a></div></div>
         <div class="unit"><div><b>Tatuapé</b><p>Zona Leste, São Paulo. Endereço enviado no agendamento.</p></div></div>
       </div>
     </div>
-    <form id="lead" novalidate>
-      <div class="fhead"><h3>Quero agendar minha avaliação</h3><span class="fstep">Leva 30 segundos</span></div>
+    <form id="agendar" class="lead" novalidate>
+      <div class="fhead"><img src="avatar.webp" alt="Dr. Henry Silva"><div><h3>Agende sua avaliação</h3><p>Preencha em 30 segundos e continue pelo WhatsApp com a equipe do Dr. Henry.</p></div></div>
       <label>Seu nome<input id="f-nome" name="nome" autocomplete="name" placeholder="Como podemos te chamar?"></label>
       <label>WhatsApp com DDD<input id="f-tel" name="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="(11) 90000-0000"></label>
       <fieldset><legend>O que você quer melhorar?</legend><div class="opts" id="f-need">
@@ -514,9 +527,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
         <label class="opt"><input type="radio" name="unid" value="Mauá" checked><span>Mauá</span></label>
         <label class="opt"><input type="radio" name="unid" value="Tatuapé"><span>Tatuapé</span></label>
       </div></fieldset>
-      <label class="consent"><input type="checkbox" id="f-ok"><span>Autorizo o contato pelo WhatsApp para agendamento, conforme a LGPD.</span></label>
       <p class="err" id="f-err" role="alert"></p>
       <button class="btn gold" type="submit"><svg class="wa"><use href="#wa"/></svg>Agendar pelo WhatsApp</button>
+      <p class="fine">Seus dados são usados só para o agendamento.</p>
       <ol class="next"><li>Você envia a mensagem pronta</li><li>A equipe responde com os horários</li><li>Você escolhe o melhor dia</li></ol>
       <div class="done" id="done"><h3>Tudo pronto!</h3><p>Toque no botão para enviar sua mensagem e escolher o horário.</p><a class="btn gold" id="done-link" href="#"><svg class="wa"><use href="#wa"/></svg>Abrir o WhatsApp</a></div>
     </form>
@@ -589,7 +602,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
   ig.forEach(([src, u]) => { const a = document.createElement('a'); a.href = 'https://www.instagram.com/dr.henrysilva/' + u + '/'; const im = document.createElement('img'); im.src = src; im.alt = 'Post do Instagram do Dr. Henry Silva'; im.loading = 'lazy'; a.appendChild(im); igg.appendChild(a); });
   for (const c of document.querySelectorAll('.cmp')) { const r = c.querySelector('input'); const setX = v => c.style.setProperty('--x', v + '%'); r.addEventListener('input', () => setX(r.value)); setX(50); }
   for (const a of document.querySelectorAll('[data-need]')) a.addEventListener('click', () => { const r = document.querySelector(`input[name=need][value="${a.dataset.need}"]`); if (r) r.checked = true; });
-  const form = document.getElementById('lead'), err = document.getElementById('f-err');
+  const form = document.getElementById('agendar'), err = document.getElementById('f-err');
   const tel = document.getElementById('f-tel');
   tel.addEventListener('input', () => { let d = tel.value.replace(/\D/g, '').slice(0, 11); tel.value = d.length > 6 ? `(${d.slice(0,2)}) ${d.slice(2,7)}-${d.slice(7)}` : d.length > 2 ? `(${d.slice(0,2)}) ${d.slice(2)}` : d; });
   form.addEventListener('submit', e => {
@@ -597,16 +610,23 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
     const nome = document.getElementById('f-nome').value.trim(), digits = tel.value.replace(/\D/g, '');
     if (nome.length < 2) { err.textContent = 'Digite seu nome.'; return; }
     if (digits.length < 10) { err.textContent = 'Digite um WhatsApp com DDD.'; return; }
-    if (!document.getElementById('f-ok').checked) { err.textContent = 'Marque a autorização de contato para continuar.'; return; }
     err.textContent = '';
     const need = document.querySelector('input[name=need]:checked').value, unid = document.querySelector('input[name=unid]:checked').value;
     const msg = `Olá! Sou ${nome} e vim pelo site do Dr. Henry. Quero agendar uma avaliação na unidade ${unid}. O que quero melhorar: ${need}. Meu WhatsApp: ${tel.value}.`;
     const url = wa(msg);
     track('Lead', {content_name: need, content_category: unid});
     document.getElementById('done-link').href = url;
-    for (const el of form.querySelectorAll(':scope > label, :scope > fieldset, :scope > .btn, :scope > .next, :scope > .fhead, :scope > .consent')) el.style.display = 'none';
+    for (const el of form.querySelectorAll(':scope > label, :scope > fieldset, :scope > .btn, :scope > .next, :scope > .fhead, :scope > .fine')) el.style.display = 'none';
     document.getElementById('done').classList.add('on');
     if (window.top === window) setTimeout(() => { location.href = url; }, 400);
+  });
+  for (const a of document.querySelectorAll('a[href="#agendar"]')) a.addEventListener('click', e => {
+    e.preventDefault();
+    const f = document.getElementById('agendar');
+    f.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start'});
+    f.classList.add('pulse'); setTimeout(() => f.classList.remove('pulse'), 1600);
+    if (matchMedia('(min-width: 961px)').matches) setTimeout(() => document.getElementById('f-nome').focus({preventScroll: true}), 600);
+    track('ViewContent', {content_name: 'formulario'});
   });
   const st = document.getElementById('sticky'), book = document.getElementById('agendar');
   let bookVisible = false;
